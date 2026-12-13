@@ -7,7 +7,7 @@
     <price>58.50</price>
     <cost>37.57</cost>
     <available>true</available>
-    <quantity>42</quantity>
+    <quantity>39</quantity>
     <description>&lt;p&gt;RepairVite-SE™ is gebaseerd op onze populaire RepairVite™ formule en is bedoeld om gerichte darmondersteuning te bieden. Een hoogwaardige, selectieve mix met borstelrandenzymen, L-glutamine en zinkcarnosine is opgenomen om het darmcelmetabolisme en het microbiële milieu van de darm te ondersteunen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Gluten Free&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;.&lt;/p&gt;
@@ -29,7 +29,7 @@ Alleen voor voedingsdoeleinden.&lt;/p&gt;
     <price>70.21</price>
     <cost>45.09</cost>
     <available>true</available>
-    <quantity>53</quantity>
+    <quantity>52</quantity>
     <description>&lt;p&gt;EnteroVite™ vertegenwoordigt de nieuwste wetenschap op het gebied van microbiotasupplementen. Het levert korte keten vetzuren (SCFA&amp;#x27;s) - de natuurlijke eindproducten (postbiotica) van de vertering van complexe koolhydraten door darmbacteriën. Een toenemend aantal onderzoeken toont de brede en diepgaande effecten van SCFA&amp;#x27;s aan, zowel lokaal, in de gezondheid van het darmslijmvlies en de diversiteit van de microbiota, als systemisch als moleculaire boodschappers.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Gluten Free, Hypoallergenic&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Vitamine E (als d-alfa-tocoferolacetaat) (45 IE) 30 mg&lt;br&gt;Calcium (als calcium β-hydroxy β-methylbutyraat en calciumpropionaat) 80 mg&lt;br&gt;Gepatenteerd mengsel (boterzuur (als calcium-β-hydroxy β-methylbutyraat)/calciumpropionaat) 540 mg&lt;/p&gt;
@@ -73,7 +73,7 @@ Alleen voor voedingsdoeleinden&lt;/p&gt;
     <price>36.26</price>
     <cost>23.29</cost>
     <available>true</available>
-    <quantity>11</quantity>
+    <quantity>10</quantity>
     <description>&lt;p&gt;BileMin™ biedt ondersteuning voor meerdere aspecten van het galsysteem met behulp van een speciale mix van fytonutriënten en plantaardige enzymen. Elke capsule bevat meer dan 90 mg gestandaardiseerde fosfolipiden en 325 mg hoogwaardig, gestandaardiseerd paardenbloemwortelextract. Deze formule kan ook nuttig zijn als onderdeel van een ontgiftingsprogramma.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Gluten Free, Hypoallergenic, Vegetarian&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Vitamine C (als ascorbinezuur) 45 mg&lt;br&gt;Paardebloemextract (Taraxacum officinale) (wortel) (gestandaardiseerd op 20% taraxasterolen) 325 mg&lt;br&gt;Mariadistelextract (Silybum marianum) (zaden) (gestandaardiseerd op 80% silymarine) 93 mg&lt;br&gt;Fosfolipiden (uit soja) (gestandaardiseerd op 39% fosfatidylcholine) 93 mg&lt;br&gt;Taurine 93 mg&lt;br&gt;Gember (Zingiber officinale) (wortel) 75 mg&lt;br&gt;Proprietary Blend (biet (Beta vulgaris) (wortel)/ peptidase / lipase) 106 mg&lt;/p&gt;
@@ -202,7 +202,7 @@ Alleen voor voedingsdoeleinden.&lt;/p&gt;
     <price>69.04</price>
     <cost>44.34</cost>
     <available>true</available>
-    <quantity>45</quantity>
+    <quantity>44</quantity>
     <description>&lt;p&gt;RepairVite-GT Plus ondersteunt het maag-darmkanaal en de slijmvliezen door 4 belangrijke ingrediënten te leveren: L-glutamine, gedeglycyrrhizineerde zoethout, aloë vera-extract en gemberextract. Bovendien bevat deze formule een gepatenteerde mix van enzymen die gericht zijn op het ondersteunen van de spijsvertering en de opname van voedingsstoffen. Dit product levert per portie 3,5 g van het aminozuur L-glutamine, speciaal geselecteerd om zowel een brandstofbron als precursoren te bieden voor de groei van snel delende cellen in het darmslijmvlies.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Gluten Free, Hypoallergenic&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;L-glutamine 3,5 g&lt;br&gt;Gedeglycyrrhizineerd zoethoutextract (Glycyrrhiza glabra) (wortel) 500 mg&lt;br&gt;Aloë vera-extract (Aloë barbadensis) (blad) 50 mg&lt;br&gt;Gemberextract (Zingiber officinale) (wortel) 40 mg&lt;br&gt;Gepatenteerd enzymmengsel (DPP IV-peptidasemengsel (protease I II III IV V) / Amylase I / Amylase II / Glucoamylase / Lactase / Alfa-galactosidase / Papaïne / Bromelaïne / Lipase / Cellulase) 200 mg&lt;/p&gt;
@@ -284,8 +284,8 @@ Alleen voor voedingsdoeleinden.&lt;/p&gt;
     <barcode/>
     <price>104.15</price>
     <cost>66.88</cost>
-    <available>true</available>
-    <quantity>2</quantity>
+    <available>false</available>
+    <quantity>0</quantity>
     <description>&lt;p&gt;Turmero-XL Active is een geëmulgeerde, gemicroniseerde formulering die een geconcentreerde bron van curcuminoïden (gestandaardiseerd op 95%) levert in combinatie met extract van zwarte peper in een aangenaam smakende vloeistof. Micronisatie vermindert de deeltjesgrootte om de absorptie te bevorderen en het is bekend dat extract van zwarte peper de biologische beschikbaarheid van curcumine aanzienlijk verbetert. Deze unieke formule verbetert de curcuminesuppletie voor optimale uitkomsten voor de patiënt en betrouwbare resultaten. Kurkuma, een bron van curcumine, wordt al ongeveer 4.000 jaar gebruikt om gezondheid en welzijn te ondersteunen en de moderne wetenschap bevestigt dat curcumine een breed scala aan gezondheidsvoordelen heeft.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Gluten Free, Hypoallergenic&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Proprietary Blend (kurkuma-extract (Curcuma longa) (wortel) (gestandaardiseerd op 95% curcuminoïden)/zwarte peper-extract (Piper nigrum) (fruit)) 420 mg&lt;/p&gt;
