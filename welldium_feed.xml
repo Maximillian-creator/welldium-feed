@@ -6,8 +6,8 @@
     <barcode/>
     <price>67.12</price>
     <cost>41.51</cost>
-    <available>true</available>
-    <quantity>1927</quantity>
+    <available>false</available>
+    <quantity>0</quantity>
     <description>&lt;p&gt;MegaSporeBiotic™ is een 100% op sporen gebaseerd, breedspectrum probioticum waarvan klinisch is aangetoond dat het een gezonde darmbarrièrefunctie behoudt. Deze unieke formule die volledig uit sporen bestaat, conditioneert de darm effectief door de microbiële diversiteit te bevorderen en belangrijke gezondheidsbevorderende, commensale darmbacteriën te behouden. MegaSporeBiotic™ heeft geen koeling nodig en behoudt zijn werkzaamheid tijdens antibioticatherapie.&lt;/p&gt;
 &lt;p&gt;MegaSporeBiotic™ is een voedingssupplement met een combinatie van vier sporevormende Bacillus-stammen – Bacillus subtilis HU58, Bacillus coagulans SC-208, Bacillus clausii SC-109 en Bacillus licheniformis SL-307 – in een vegetarische cellulosecapsule.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
@@ -53,7 +53,7 @@ Hoewel deze symptomen ongemakkelijk kunnen zijn, zijn ze een teken dat het produ
     <price>67.08</price>
     <cost>41.51</cost>
     <available>true</available>
-    <quantity>1938</quantity>
+    <quantity>1937</quantity>
     <description>&lt;p&gt;MegaMucosa is het eerste volledige mucosale ondersteuningssupplement in zijn soort, geformuleerd om een gezonde slijmvliesbarrière opnieuw op te bouwen. MegaMucosa bevat ook een mix van vijf specifiek geselecteerde aminozuren en bioflavonoïden die klinisch aangetoond zijn te ondersteunen bij de microbiële diversiteit en het verlichten van barrièrestoornissen, ook wel bekend als lekkende darm.&lt;/p&gt;
 &lt;p&gt;Mega Mucosa™ is een voedingssupplement dat de aminozuren L-proline, L-serine, L-threonine en L-cysteïne combineert met serumafgeleid runderimmunoglobulineconcentraat (ImmuniLin®) en citrusbioflavonoïden, met een natuurlijke smaak van limonade en framboos.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic&lt;/p&gt;
@@ -160,8 +160,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <barcode/>
     <price>67.08</price>
     <cost>39.16</cost>
-    <available>true</available>
-    <quantity>268</quantity>
+    <available>false</available>
+    <quantity>0</quantity>
     <description>&lt;p&gt;Is het eerste Precision Prebiotic-supplement™ dat bestaat uit klinisch geteste, niet-verteerbare oligosacchariden die de microbiële diversiteit kunnen vergroten en selectief nuttige bacteriën zoals Akkermansia muciniphila, Faecalibacterium prausnitzii en Bifidobacteria kunnen voeden. MegaPre™ VERSTERKT de gunstige microbiële veranderingen die door MegaSporeBiotic™ worden gecreëerd om een sterk en divers microbioom te bevorderen.&lt;/p&gt;
 &lt;p&gt;MegaPre™ is een voedingssupplement dat per portie 4 g levert van een functionele vezelmix van galacto-oligosachariden (Bimuno®), xylo-oligosachariden, poeder van gele kiwi (Livaux®) en poeder van groene kiwi (ACTAZIN™).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Gepatenteerde functionele vezelmix 4 g&lt;br&gt;Galacto-oligosacchariden (Bimuno)&lt;br&gt;Organische Fucto-oligosacchariden (Livaux en ACTAZIN)&lt;br&gt;Organische xylo-oligosacchariden (PreticX)&lt;/p&gt;
@@ -397,7 +397,7 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <price>27.65</price>
     <cost>17.76</cost>
     <available>true</available>
-    <quantity>87</quantity>
+    <quantity>85</quantity>
     <description>&lt;p&gt;Invivo Bio.Me Prebio PHGG levert 100% pure, onvervalste Sunfiber® gedeeltelijk gehydrolyseerde guargom, met 5 g oplosbare galactomannan prebiotische vezels per dagelijkse portie. Afkomstig van de zaden van Cyamopsis tetragonoloba via gecontroleerde enzymatische splitsing, zijn de polysaccharideketens geoptimaliseerd voor lage viscositeit en volledige wateroplosbaarheid zonder gelering. Deze verfijnde moleculaire structuur zorgt voor zachte, uniforme colonfermentatie en een hoge fysiologische tolerantie over diverse gastro-intestinale profielen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Vegan&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Sunfiber® AG&lt;/p&gt;
@@ -527,7 +527,7 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <price>29.12</price>
     <cost>18.70</cost>
     <available>true</available>
-    <quantity>3</quantity>
+    <quantity>2</quantity>
     <description>&lt;p&gt;Een oplosbare prebiotische vezel gericht op het verhogen van Bifidobacterium en lactobacillen, en dus de algehele samenstelling van het darmmicrobioom.&lt;/p&gt;
 &lt;p&gt;Een oplosbare prebiotische vezel gericht op het verhogen van Bifidobacterium en lactobacillen, en dus de algehele samenstelling van het darmmicrobioom.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Galactooligosaccharides&lt;/p&gt;
@@ -800,7 +800,7 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <price>46.61</price>
     <cost>29.93</cost>
     <available>true</available>
-    <quantity>233</quantity>
+    <quantity>232</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
 
 Kan helpen bij het ondersteunen van de gezonde reactie van de darm op ingenomen histamine
