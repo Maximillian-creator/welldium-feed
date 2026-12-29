@@ -53,7 +53,7 @@ Hoewel deze symptomen ongemakkelijk kunnen zijn, zijn ze een teken dat het produ
     <price>67.08</price>
     <cost>41.51</cost>
     <available>true</available>
-    <quantity>1933</quantity>
+    <quantity>1932</quantity>
     <description>&lt;p&gt;MegaMucosa is het eerste volledige mucosale ondersteuningssupplement in zijn soort, geformuleerd om een gezonde slijmvliesbarrière opnieuw op te bouwen. MegaMucosa bevat ook een mix van vijf specifiek geselecteerde aminozuren en bioflavonoïden die klinisch aangetoond zijn te ondersteunen bij de microbiële diversiteit en het verlichten van barrièrestoornissen, ook wel bekend als lekkende darm.&lt;/p&gt;
 &lt;p&gt;Mega Mucosa™ is een voedingssupplement dat de aminozuren L-proline, L-serine, L-threonine en L-cysteïne combineert met serumafgeleid runderimmunoglobulineconcentraat (ImmuniLin®) en citrusbioflavonoïden, met een natuurlijke smaak van limonade en framboos.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic&lt;/p&gt;
@@ -161,7 +161,7 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <price>67.08</price>
     <cost>39.16</cost>
     <available>true</available>
-    <quantity>266</quantity>
+    <quantity>264</quantity>
     <description>&lt;p&gt;Is het eerste Precision Prebiotic-supplement™ dat bestaat uit klinisch geteste, niet-verteerbare oligosacchariden die de microbiële diversiteit kunnen vergroten en selectief nuttige bacteriën zoals Akkermansia muciniphila, Faecalibacterium prausnitzii en Bifidobacteria kunnen voeden. MegaPre™ VERSTERKT de gunstige microbiële veranderingen die door MegaSporeBiotic™ worden gecreëerd om een sterk en divers microbioom te bevorderen.&lt;/p&gt;
 &lt;p&gt;MegaPre™ is een voedingssupplement dat per portie 4 g levert van een functionele vezelmix van galacto-oligosachariden (Bimuno®), xylo-oligosachariden, poeder van gele kiwi (Livaux®) en poeder van groene kiwi (ACTAZIN™).&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Gepatenteerde functionele vezelmix 4 g&lt;br&gt;Galacto-oligosacchariden (Bimuno)&lt;br&gt;Organische Fucto-oligosacchariden (Livaux en ACTAZIN)&lt;br&gt;Organische xylo-oligosacchariden (PreticX)&lt;/p&gt;
@@ -418,7 +418,7 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <price>30.23</price>
     <cost>18.19</cost>
     <available>true</available>
-    <quantity>201</quantity>
+    <quantity>200</quantity>
     <description>&lt;p&gt;Een kleurloze, smaakloze prebiotische vezel afkomstig van de zaden van de guarplant. Dit poeder lost op in water en het is aangetoond dat het goed wordt verdragen door personen met darmklachten, waaronder IBS en SIBO.&lt;/p&gt;
 &lt;p&gt;Bio.Me Prebio PHGG is een kleurloze, smaakloze prebiotische vezel afkomstig van de zaden van de guarplant. Dit poeder lost op in water en is goed verdragen bij personen met darmklachten, waaronder PDS en SIBO.
 
@@ -527,7 +527,7 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <price>29.12</price>
     <cost>19.60</cost>
     <available>true</available>
-    <quantity>26</quantity>
+    <quantity>25</quantity>
     <description>&lt;p&gt;Een oplosbare prebiotische vezel gericht op het verhogen van Bifidobacterium en lactobacillen, en dus de algehele samenstelling van het darmmicrobioom.&lt;/p&gt;
 &lt;p&gt;Een oplosbare prebiotische vezel gericht op het verhogen van Bifidobacterium en lactobacillen, en dus de algehele samenstelling van het darmmicrobioom.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Galactooligosaccharides&lt;/p&gt;
@@ -741,8 +741,8 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <sku>LITH-ORO-CAP</sku>
     <title>Lithium Orotate - 100 capsules</title>
     <barcode/>
-    <price>25.53</price>
-    <cost>16.39</cost>
+    <price>25.88</price>
+    <cost>16.62</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -767,8 +767,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>SAC-BOUL-CAP</sku>
     <title>Saccharomyces Boulardii - 60 Capsules</title>
     <barcode/>
-    <price>25.53</price>
-    <cost>16.39</cost>
+    <price>25.88</price>
+    <cost>16.62</cost>
     <available>true</available>
     <quantity>219</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -797,10 +797,10 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>PB-HIS-CAP</sku>
     <title>ProBiota HistaminX - 60 capsules</title>
     <barcode/>
-    <price>46.61</price>
-    <cost>29.93</cost>
+    <price>47.25</price>
+    <cost>30.34</cost>
     <available>true</available>
-    <quantity>218</quantity>
+    <quantity>217</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
 
 Kan helpen bij het ondersteunen van de gezonde reactie van de darm op ingenomen histamine
@@ -825,8 +825,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>MAGN-CAP</sku>
     <title>Optimal Magnesium - 90 capsules</title>
     <barcode/>
-    <price>24.42</price>
-    <cost>15.68</cost>
+    <price>24.75</price>
+    <cost>15.90</cost>
     <available>true</available>
     <quantity>124</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -851,8 +851,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>NAC-CAP</sku>
     <title>NAC (N-Acetyl-L-Cysteine) - 90 Capsules</title>
     <barcode/>
-    <price>26.63</price>
-    <cost>17.10</cost>
+    <price>27.00</price>
+    <cost>17.34</cost>
     <available>true</available>
     <quantity>78</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -880,8 +880,8 @@ Vrij van: Melk, Ei, Vis, Schelpdieren, Noten, Pinda&amp;#x27;s, Tarwe, Kunstmati
     <sku>OP-MULTI-ONE-CAP</sku>
     <title>Multivitamin One - 45 capsules</title>
     <barcode/>
-    <price>41.06</price>
-    <cost>26.37</cost>
+    <price>41.63</price>
+    <cost>26.73</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -906,8 +906,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>DIM-I3C-CAP</sku>
     <title>DIM + I3C - 60 Capsules</title>
     <barcode/>
-    <price>47.72</price>
-    <cost>30.65</cost>
+    <price>48.37</price>
+    <cost>31.07</cost>
     <available>true</available>
     <quantity>125</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -938,8 +938,8 @@ Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Soja, Glu
     <sku>ZINC-CARN-CAP</sku>
     <title>Zinc Carnosine - 60 Capsules</title>
     <barcode/>
-    <price>47.72</price>
-    <cost>30.65</cost>
+    <price>48.37</price>
+    <cost>31.07</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -965,8 +965,8 @@ Zink is een belangrijk mineraal dat kan helpen bij het ondersteunen van veel enz
     <sku>TRAC-MIN-CAP</sku>
     <title>Trace Minerals Complex - 30 capsules</title>
     <barcode/>
-    <price>22.19</price>
-    <cost>14.25</cost>
+    <price>22.50</price>
+    <cost>14.45</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -993,8 +993,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>MAG-GLY-POW</sku>
     <title>Magnesium Glycinate - 187.5 g powder</title>
     <barcode/>
-    <price>41.06</price>
-    <cost>26.37</cost>
+    <price>41.63</price>
+    <cost>26.73</cost>
     <available>true</available>
     <quantity>78</quantity>
     <description>&lt;p&gt;Magnesiumglycinaatchelaat: Aan glycine gebonden magnesium ondersteunt een optimale opname en benutting van magnesium, evenals ontspanning en gevoelens van rust. Deze vorm van magnesium wordt goed opgenomen en heeft minder kans op laxerende effecten of gastro-intestinale klachten.†&lt;/p&gt;
@@ -1016,8 +1016,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>TRAC-MIN-II-CAP</sku>
     <title>Trace Minerals Complex II - 30 Capsules</title>
     <barcode/>
-    <price>22.19</price>
-    <cost>14.25</cost>
+    <price>22.50</price>
+    <cost>14.45</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1044,8 +1044,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>OXB-125-CAP</sku>
     <title>Ox Bile - 120 capsules</title>
     <barcode/>
-    <price>22.19</price>
-    <cost>14.25</cost>
+    <price>22.50</price>
+    <cost>14.45</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1072,8 +1072,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>PHO-SER-CAP</sku>
     <title>Phosphatidyl Serine - 60 Capsules</title>
     <barcode/>
-    <price>54.38</price>
-    <cost>34.92</cost>
+    <price>55.12</price>
+    <cost>35.40</cost>
     <available>true</available>
     <quantity>49</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1098,8 +1098,8 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <sku>MOLY-CAP</sku>
     <title>Molybdenum - 90 capsules</title>
     <barcode/>
-    <price>21.08</price>
-    <cost>13.54</cost>
+    <price>21.37</price>
+    <cost>13.73</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1124,8 +1124,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>ACETYL-CAP</sku>
     <title>Acetyl-L-Carnitine - 90 capsules</title>
     <barcode/>
-    <price>29.96</price>
-    <cost>19.24</cost>
+    <price>30.38</price>
+    <cost>19.51</cost>
     <available>true</available>
     <quantity>43</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1150,8 +1150,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>HIS-DIG-CAP</sku>
     <title>DAO Enzyme (formerly Histamine Digest™) - 30 capsules</title>
     <barcode/>
-    <price>44.38</price>
-    <cost>28.50</cost>
+    <price>45.00</price>
+    <cost>28.90</cost>
     <available>true</available>
     <quantity>80</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1175,8 +1175,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>HISTA-90-CAP</sku>
     <title>DAO Enzyme - 90 Capsules (formerly Histamine Digest™) - 90 capsules</title>
     <barcode/>
-    <price>99.88</price>
-    <cost>64.14</cost>
+    <price>101.25</price>
+    <cost>65.02</cost>
     <available>true</available>
     <quantity>27</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1200,8 +1200,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>HISTA-X-CAP</sku>
     <title>HistaminX - 60 Capsules</title>
     <barcode/>
-    <price>52.16</price>
-    <cost>33.49</cost>
+    <price>52.88</price>
+    <cost>33.96</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1234,8 +1234,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>VITA-DK-K2-LIQ</sku>
     <title>Vitamin D3 + K2 Drops - 900 Servings</title>
     <barcode/>
-    <price>32.19</price>
-    <cost>20.67</cost>
+    <price>32.62</price>
+    <cost>20.95</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1262,8 +1262,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>BCOM-CAP</sku>
     <title>B Complex Plus - 100 Capsules</title>
     <barcode/>
-    <price>35.51</price>
-    <cost>22.81</cost>
+    <price>36.00</price>
+    <cost>23.12</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1297,8 +1297,8 @@ Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Soja, Glu
     <sku>PB-FIDO-CAP</sku>
     <title>ProBiota Bifidobacterium - 60 capsules</title>
     <barcode/>
-    <price>54.38</price>
-    <cost>34.92</cost>
+    <price>55.12</price>
+    <cost>35.40</cost>
     <available>true</available>
     <quantity>48</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1325,8 +1325,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>ASH-CAP</sku>
     <title>Ashwagandha - 60 capsules</title>
     <barcode/>
-    <price>29.96</price>
-    <cost>19.24</cost>
+    <price>30.38</price>
+    <cost>19.51</cost>
     <available>true</available>
     <quantity>26</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1353,8 +1353,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>HOMO-PLUS-CAP</sku>
     <title>Homocysteine Nutrients - 60 capsules</title>
     <barcode/>
-    <price>41.06</price>
-    <cost>26.37</cost>
+    <price>41.63</price>
+    <cost>26.73</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1390,8 +1390,8 @@ Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Soja, Glu
     <sku>LIV-NUT-CAP</sku>
     <title>Liver Nutrients - 60 Capsules</title>
     <barcode/>
-    <price>32.19</price>
-    <cost>20.67</cost>
+    <price>32.62</price>
+    <cost>20.95</cost>
     <available>true</available>
     <quantity>23</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1416,8 +1416,8 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <sku>AB12L5-LOZ</sku>
     <title>Methyl B12 with L-Methylfolate - 60 lozenges</title>
     <barcode/>
-    <price>29.96</price>
-    <cost>19.24</cost>
+    <price>30.38</price>
+    <cost>19.51</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1443,8 +1443,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>OP-FISH-SG</sku>
     <title>Fish Oil - 60 softgels</title>
     <barcode/>
-    <price>49.93</price>
-    <cost>32.07</cost>
+    <price>50.62</price>
+    <cost>32.51</cost>
     <available>true</available>
     <quantity>41</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1469,8 +1469,8 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <sku>ADR-NUT-CAP</sku>
     <title>Stress Nutrients - 90 capsules</title>
     <barcode/>
-    <price>42.17</price>
-    <cost>27.08</cost>
+    <price>42.75</price>
+    <cost>27.45</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1514,8 +1514,8 @@ Vrij van: Zuivel, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Soja&lt
     <sku>AB12LD-LOZ</sku>
     <title>Methyl B12 1000 - 60 lozenges</title>
     <barcode/>
-    <price>22.19</price>
-    <cost>14.25</cost>
+    <price>22.50</price>
+    <cost>14.45</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1539,8 +1539,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>COQ-CAP</sku>
     <title>CoQ10 - 60 capsules</title>
     <barcode/>
-    <price>65.48</price>
-    <cost>42.05</cost>
+    <price>66.37</price>
+    <cost>42.62</cost>
     <available>true</available>
     <quantity>12</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1569,8 +1569,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>HB12FA-LOZ</sku>
     <title>Hydroxo B12 with Folinic Acid - 60 lozenges</title>
     <barcode/>
-    <price>29.96</price>
-    <cost>19.24</cost>
+    <price>30.38</price>
+    <cost>19.51</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1600,8 +1600,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>ELYTE-O-POW</sku>
     <title>Optimal Electrolyte Orange - 190.8 g powder</title>
     <barcode/>
-    <price>44.38</price>
-    <cost>28.50</cost>
+    <price>45.00</price>
+    <cost>28.90</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1627,8 +1627,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>BCOMMF-CAP</sku>
     <title>B Complex Methyl-Free - 100 Capsules</title>
     <barcode/>
-    <price>35.51</price>
-    <cost>22.81</cost>
+    <price>36.00</price>
+    <cost>23.12</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1686,8 +1686,8 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <sku>GI-PLUS-P-POW</sku>
     <title>Gut Nutrients - 232 g powder</title>
     <barcode/>
-    <price>75.46</price>
-    <cost>48.46</cost>
+    <price>76.50</price>
+    <cost>49.13</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1712,8 +1712,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>ELYTE-L-POW</sku>
     <title>Optimal Electrolyte Lemonade - 190.8 g powder</title>
     <barcode/>
-    <price>44.38</price>
-    <cost>28.50</cost>
+    <price>45.00</price>
+    <cost>28.90</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1739,8 +1739,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>OP-MAN-CAP</sku>
     <title>Optimal Man - 120 Capsules</title>
     <barcode/>
-    <price>77.68</price>
-    <cost>49.89</cost>
+    <price>78.75</price>
+    <cost>50.57</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1806,8 +1806,8 @@ Acetyl-L-Carnitine, Alfa Liponzuur en PQQ: Ondersteunt een gezonde energieproduc
     <sku>VITA-C-PLUS-POW</sku>
     <title>Vitamin C Plus - 155.1 g powder</title>
     <barcode/>
-    <price>44.38</price>
-    <cost>28.50</cost>
+    <price>45.00</price>
+    <cost>28.90</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1832,8 +1832,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>OP-PC-SG</sku>
     <title>Optimal PC - 90 softgels</title>
     <barcode/>
-    <price>52.16</price>
-    <cost>33.49</cost>
+    <price>52.88</price>
+    <cost>33.96</cost>
     <available>true</available>
     <quantity>5</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1858,8 +1858,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>MULTI-ONE-MF-CAP</sku>
     <title>Multivitamin One MF - 45 Capsules</title>
     <barcode/>
-    <price>41.06</price>
-    <cost>26.37</cost>
+    <price>41.63</price>
+    <cost>26.73</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1889,8 +1889,8 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <sku>GAL-NUT-CAP</sku>
     <title>Bile Nutrients - 120 Capsules</title>
     <barcode/>
-    <price>46.61</price>
-    <cost>29.93</cost>
+    <price>47.25</price>
+    <cost>30.34</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1917,8 +1917,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>ELYTE-B-POW</sku>
     <title>Optimal Electrolyte Berry - 192 g powder</title>
     <barcode/>
-    <price>44.38</price>
-    <cost>28.50</cost>
+    <price>45.00</price>
+    <cost>28.90</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1944,8 +1944,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>HYA-B12-LOZ</sku>
     <title>Hydroxo-Adeno B12 - 60 lozenges</title>
     <barcode/>
-    <price>26.63</price>
-    <cost>17.10</cost>
+    <price>27.00</price>
+    <cost>17.34</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -1969,8 +1969,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>GI-CAP</sku>
     <title>Gut Nutrients - 150 capsules</title>
     <barcode/>
-    <price>55.49</price>
-    <cost>35.64</cost>
+    <price>56.24</price>
+    <cost>36.12</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -2003,8 +2003,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>VITA-C-LIPO</sku>
     <title>Liposomal Vitamin C - 150 mL liposomal</title>
     <barcode/>
-    <price>42.17</price>
-    <cost>27.08</cost>
+    <price>42.75</price>
+    <cost>27.45</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -2035,8 +2035,8 @@ Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Soja, Glu
     <sku>FOL-ACD-LOZ</sku>
     <title>Folinic Acid - 60 lozenges</title>
     <barcode/>
-    <price>22.19</price>
-    <cost>14.25</cost>
+    <price>22.50</price>
+    <cost>14.45</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -2060,8 +2060,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>OP-MULTI-TAB</sku>
     <title>Multivitamin One Chewable - 30 tablets</title>
     <barcode/>
-    <price>41.06</price>
-    <cost>26.37</cost>
+    <price>41.63</price>
+    <cost>26.73</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -2088,8 +2088,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>MAG-MAL-POW</sku>
     <title>Magnesium Malate Powder - 250 g powder</title>
     <barcode/>
-    <price>25.53</price>
-    <cost>16.39</cost>
+    <price>25.88</price>
+    <cost>16.62</cost>
     <available>true</available>
     <quantity>13</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -2118,8 +2118,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>IRON-TAB</sku>
     <title>Iron - 60 chewables</title>
     <barcode/>
-    <price>22.19</price>
-    <cost>14.25</cost>
+    <price>22.50</price>
+    <cost>14.45</cost>
     <available>true</available>
     <quantity>11</quantity>
     <description>&lt;p&gt;Een zachte, goed verdragen vorm van ijzer kan helpen bij het ondersteunen van een gezond ijzergehalte wanneer suppletie nodig is
@@ -2142,8 +2142,8 @@ Ijzer heeft bepaalde ondersteunende voedingsstoffen nodig, zoals vitamine C, voo
     <sku>BMINUS-CAP</sku>
     <title>B Minus - 100 capsules</title>
     <barcode/>
-    <price>35.51</price>
-    <cost>22.81</cost>
+    <price>36.00</price>
+    <cost>23.12</cost>
     <available>true</available>
     <quantity>14</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -2170,8 +2170,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>ELYTE-U-POW</sku>
     <title>Optimal Electrolyte Unflavored - 168.6 g powder</title>
     <barcode/>
-    <price>44.38</price>
-    <cost>28.50</cost>
+    <price>45.00</price>
+    <cost>28.90</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -2197,8 +2197,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>RIBO-FLAV-CAP</sku>
     <title>Riboflavin - 60 Capsules</title>
     <barcode/>
-    <price>27.74</price>
-    <cost>17.81</cost>
+    <price>28.12</price>
+    <cost>18.06</cost>
     <available>true</available>
     <quantity>16</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -2220,8 +2220,8 @@ Kan helpen bij het ondersteunen van een gezond tryptofaanmetabolisme&lt;/p&gt;
     <sku>HYD-B12-LOZ</sku>
     <title>Hydroxo B12 - 60 lozenges</title>
     <barcode/>
-    <price>26.63</price>
-    <cost>17.10</cost>
+    <price>27.00</price>
+    <cost>17.34</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -2250,8 +2250,8 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <sku>ZINC-LOZ</sku>
     <title>Zinc Lozenge - 60 lozenges</title>
     <barcode/>
-    <price>21.08</price>
-    <cost>13.54</cost>
+    <price>21.37</price>
+    <cost>13.73</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -2278,8 +2278,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>KIDS-MULTI-TAB</sku>
     <title>Kids Multivitamin Chewable - 60 chewables</title>
     <barcode/>
-    <price>33.29</price>
-    <cost>21.38</cost>
+    <price>33.75</price>
+    <cost>21.67</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Kids Multivitamin Chewable van Seeking Health biedt een heerlijk smakende multivitamine die speciaal is samengesteld voor kinderen. Het bevat vitamines en mineralen die zacht zijn voor de maag en een hoge biobeschikbaarheid hebben.&lt;/p&gt;
@@ -2298,8 +2298,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>SERO-NUT-CAP</sku>
     <title>Serotonin Nutrients - 60 capsules</title>
     <barcode/>
-    <price>52.16</price>
-    <cost>33.49</cost>
+    <price>52.88</price>
+    <cost>33.96</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties 
@@ -2332,8 +2332,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>NIACIN-CAP</sku>
     <title>Niacin - 100 Capsules</title>
     <barcode/>
-    <price>24.42</price>
-    <cost>15.68</cost>
+    <price>24.75</price>
+    <cost>15.90</cost>
     <available>true</available>
     <quantity>4</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -2362,8 +2362,8 @@ Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Kunstmati
     <sku>MAG-MAL-TAB</sku>
     <title>Magnesium Chewable - 100 tablets</title>
     <barcode/>
-    <price>25.53</price>
-    <cost>16.39</cost>
+    <price>25.88</price>
+    <cost>16.62</cost>
     <available>true</available>
     <quantity>13</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
@@ -2393,8 +2393,8 @@ Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Kunstmati
     <sku>GLUT-PLUS-LOZ</sku>
     <title>Glutathione Plus Lozenge - 60 lozenges</title>
     <barcode/>
-    <price>55.49</price>
-    <cost>35.64</cost>
+    <price>56.24</price>
+    <cost>36.12</cost>
     <available>true</available>
     <quantity>2</quantity>
     <description>&lt;p&gt;Seeking Health&amp;#x27;s Glutathione Plus Lozenge biedt Emothion® S-acetyl-L-glutathion, een handelsmerk van glutathion waarvan is onderzocht dat het stabieler is dan andere soorten. Glutathion fungeert als de nummer één antioxidant en ontgiftingsstof van het lichaam. De formule is verrijkt met selenium, riboflavine, PQQ en molybdeen. 
@@ -2417,8 +2417,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>ENG-NUT-LOZ</sku>
     <title>Energy Nutrients - 30 lozenges</title>
     <barcode/>
-    <price>33.29</price>
-    <cost>21.38</cost>
+    <price>33.75</price>
+    <cost>21.67</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Energy Nutrients by Seeking Health is een combinatie van bioactieve PeakATP™ en Emothion™. Dit synergetische duo levert krachtig direct cellulaire energie en ondersteunt energieproducerende mitochondriën. 
@@ -2439,8 +2439,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <sku>OP-FOC-CAP</sku>
     <title>Optimal Focus - 60 Capsules</title>
     <barcode/>
-    <price>55.49</price>
-    <cost>35.64</cost>
+    <price>56.24</price>
+    <cost>36.12</cost>
     <available>true</available>
     <quantity>4</quantity>
     <description>&lt;p&gt;Ondersteunt een gezond geheugen
@@ -2496,8 +2496,8 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <sku>ESTRO-NUT-CAP</sku>
     <title>Estrogen Nutrients - 60 capsules</title>
     <barcode/>
-    <price>49.93</price>
-    <cost>32.07</cost>
+    <price>50.62</price>
+    <cost>32.51</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Estrogen Nutrients is een uitgebreide formule die is ontworpen om de fysiologische routes van oestrogeenmetabolisme en -afgifte te ondersteunen. Geformuleerd met zeer bio-beschikbare botanische extracten en gerichte voedingscofactoren, faciliteert het een gebalanceerde enzymatische activiteit over meerdere fasen van leverbiotransformatie. Deze synergetische mix levert de chemische voorlopers die nodig zijn om optimale hormonale homeostase bij zowel mannen als vrouwen te behouden.&lt;/p&gt;
@@ -2515,8 +2515,8 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <sku>BRAIN-NUT-TAB</sku>
     <title>Brain Nutrients - 60 lozenges</title>
     <barcode/>
-    <price>55.49</price>
-    <cost>35.64</cost>
+    <price>56.24</price>
+    <cost>36.12</cost>
     <available>true</available>
     <quantity>3</quantity>
     <description>&lt;p&gt;Brain Nutrients levert twee gepatenteerde en onderzochte antioxiderende eigenschappen in combinatie met een gevriesdroogde, geconcentreerde koninginnengelei.&lt;/p&gt;
@@ -2554,7 +2554,7 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
     <title>Pre-Workout Nutrients - 302.4 g</title>
     <barcode/>
     <price>69.63</price>
-    <cost>44.72</cost>
+    <cost>59.84</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Pre-Workout Nutrients ondersteunt het sporten met vier gerichte blends in elke portie: 
