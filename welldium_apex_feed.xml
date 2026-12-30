@@ -579,7 +579,7 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <price>76.06</price>
     <cost>48.85</cost>
     <available>true</available>
-    <quantity>12</quantity>
+    <quantity>11</quantity>
     <description>&lt;p&gt;Super Turmero™ maakt gebruik van geavanceerde vloeibare miceltechnologie om BCM-95® te leveren, een zeer biologisch beschikbare mix van curcuminoïden en essentiële oliën van kurkuma (turmerones). Verrijkt met gingerolen en extract van zwarte peper om een optimale opname te bevorderen, biedt Super Turmero een volledig spectrum van natuurlijke curcuminoïden om een gezonde cytokine-activiteit te bevorderen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Gluten Free, Hypoallergenic&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
@@ -829,8 +829,8 @@ Alleen voor voedingsdoeleinden.&lt;/p&gt;
     <barcode/>
     <price>42.12</price>
     <cost>27.05</cost>
-    <available>true</available>
-    <quantity>1</quantity>
+    <available>false</available>
+    <quantity>0</quantity>
     <description>&lt;p&gt;C Liquazome™ is een heerlijk smakende, krachtige formule die een gepatenteerd liposomaal proces gebruikt om zeer bio-beschikbare vitamine C af te leveren.
 
 C Liquazome levert vitamine C op twee manieren:  
