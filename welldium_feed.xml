@@ -115,6 +115,25 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
+    <sku>TMC-53346</sku>
+    <title>FODMate - 120 capsules</title>
+    <barcode/>
+    <price>67.08</price>
+    <cost>41.51</cost>
+    <available>true</available>
+    <quantity>203</quantity>
+    <description>&lt;p&gt;FODMATE™ is een voedingssupplement met lactase (10.000 ALU), alfa-galactosidase (1.000 GalU) en een mengsel van endo- en exo-inulinase en pectinase.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Proprietary blend – 530 mg&lt;br&gt;• Endo- and Exo Inulinase&lt;br&gt;• Pectinase&lt;br&gt;Lactase – 100 mg&lt;br&gt;Alpha galactosidase – 50 mg&lt;br&gt;Vegetable capsule (hypromellose and water)&lt;br&gt;Cellulose&lt;br&gt;Magnesium stearate&lt;br&gt;Silicon dioxide&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 2 capsules bij de maaltijden of zoals voorgeschreven door een zorgverlener.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Als je zwanger bent, borstvoeding geeft, medicijnen gebruikt of een medische aandoening hebt, raadpleeg dan je arts voordat je dit product gebruikt.
+Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
     <sku>TMC-29435</sku>
     <title>PyloGuard - 30 capsules</title>
     <barcode/>
@@ -134,6 +153,25 @@ Buiten bereik van kinderen houden.
 Niet gebruiken als de veiligheidsverzegeling is verbroken of ontbreekt.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaren op een koele, droge plaats.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>TMC-53266</sku>
+    <title>RestorFlora - 21 Capsules</title>
+    <barcode/>
+    <price>19.17</price>
+    <cost>13.99</cost>
+    <available>true</available>
+    <quantity>439</quantity>
+    <description>&lt;p&gt;RestorFlora™ is een geavanceerde microbiële mix die uitsluitend sporenvormende bacteriestammen bevat, naast een veerkrachtige gistsoort. Omdat ze een beschermende endosporenstructuur hebben, zijn deze micro-organismen zeer stabiel tegen maagzuren, galzouten en spijsverteringsenzymen zonder dat er een enterische coating nodig is. Deze uitzonderlijke overlevingskans zorgt ervoor dat de samenstellende stammen intact het onderste maag-darmkanaal bereiken, waar ze metabolisch actief worden om de intestinale homeostase te ondersteunen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Probiotic Blend – 370 mg&lt;br&gt;• Saccharomyces cerevisiae&lt;br&gt;• Bacillus clausii SC-109&lt;br&gt;• Bacillus subtilis HU58™&lt;br&gt;• Bacillus coagulans SC208&lt;br&gt;Cellulose&lt;br&gt;Vegetable capsule (hypromellose and water)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Leeftijd 5+: De eerste 7 dagen, neem na een maaltijd op hetzelfde tijdstip 2 capsules. 
+Neem de volgende 7 dagen 1 capsule per dag na een maaltijd of zoals voorgeschreven door een zorgverlener.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 21 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>TMC-53136</sku>
@@ -174,44 +212,6 @@ Buiten het bereik van kinderen houden.
 Niet gebruiken als de veiligheidsverzegeling is verbroken.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar op een koele, droge plaats.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>TMC-53266</sku>
-    <title>RestorFlora - 21 Capsules</title>
-    <barcode/>
-    <price>19.17</price>
-    <cost>13.99</cost>
-    <available>true</available>
-    <quantity>439</quantity>
-    <description>&lt;p&gt;RestorFlora™ is een geavanceerde microbiële mix die uitsluitend sporenvormende bacteriestammen bevat, naast een veerkrachtige gistsoort. Omdat ze een beschermende endosporenstructuur hebben, zijn deze micro-organismen zeer stabiel tegen maagzuren, galzouten en spijsverteringsenzymen zonder dat er een enterische coating nodig is. Deze uitzonderlijke overlevingskans zorgt ervoor dat de samenstellende stammen intact het onderste maag-darmkanaal bereiken, waar ze metabolisch actief worden om de intestinale homeostase te ondersteunen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Probiotic Blend – 370 mg&lt;br&gt;• Saccharomyces cerevisiae&lt;br&gt;• Bacillus clausii SC-109&lt;br&gt;• Bacillus subtilis HU58™&lt;br&gt;• Bacillus coagulans SC208&lt;br&gt;Cellulose&lt;br&gt;Vegetable capsule (hypromellose and water)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Leeftijd 5+: De eerste 7 dagen, neem na een maaltijd op hetzelfde tijdstip 2 capsules. 
-Neem de volgende 7 dagen 1 capsule per dag na een maaltijd of zoals voorgeschreven door een zorgverlener.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 21 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>TMC-53346</sku>
-    <title>FODMate - 120 capsules</title>
-    <barcode/>
-    <price>67.08</price>
-    <cost>41.51</cost>
-    <available>true</available>
-    <quantity>203</quantity>
-    <description>&lt;p&gt;FODMATE™ is een voedingssupplement met lactase (10.000 ALU), alfa-galactosidase (1.000 GalU) en een mengsel van endo- en exo-inulinase en pectinase.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Proprietary blend – 530 mg&lt;br&gt;• Endo- and Exo Inulinase&lt;br&gt;• Pectinase&lt;br&gt;Lactase – 100 mg&lt;br&gt;Alpha galactosidase – 50 mg&lt;br&gt;Vegetable capsule (hypromellose and water)&lt;br&gt;Cellulose&lt;br&gt;Magnesium stearate&lt;br&gt;Silicon dioxide&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 2 capsules bij de maaltijden of zoals voorgeschreven door een zorgverlener.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Als je zwanger bent, borstvoeding geeft, medicijnen gebruikt of een medische aandoening hebt, raadpleeg dan je arts voordat je dit product gebruikt.
-Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>TMC-29465</sku>
@@ -262,8 +262,8 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <barcode/>
     <price>67.08</price>
     <cost>41.52</cost>
-    <available>true</available>
-    <quantity>1</quantity>
+    <available>false</available>
+    <quantity>0</quantity>
     <description>&lt;p&gt;MegaPre™ Dairy-Free bevat een gepatenteerde mix van functionele vezels die specifiek deze belangrijke bacteriën voeden. Bacteriën zoals Faecalibacterium prausnitzii, Akkermansia muciniphila en Bifidobacteriën zijn erg belangrijk voor de menselijke gezondheid, maar hun kolonisatie kan gemakkelijk worden beïnvloed door stress, voeding, glyfosaat en andere factoren.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Gepatenteerde functionele vezelmix 3,6 g ✝&lt;br&gt;- bevat organische xylo-oligosacchariden (PreticX®)&lt;br&gt;- met biologisch gold en groen kiwipoeder (Livaux® en ACTAZIN)®&lt;/p&gt;
@@ -298,27 +298,6 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>TMC-52374</sku>
-    <title>MegaQuinone K2-7 - 60 Capsules</title>
-    <barcode/>
-    <price>53.89</price>
-    <cost>33.38</cost>
-    <available>true</available>
-    <quantity>67</quantity>
-    <description>&lt;p&gt;MegaQuinone K2-7 is een hooggedoseerde, 100% sojavrije formulering van natuurlijke vitamine K2 (MK-7) geformuleerd voor een optimale gezondheid van botten, zenuwen en hart. Deze formule bevat 160 µg vitamine K2 met vitamine K1 en gechelateerde mineralen voor absorptie.&lt;/p&gt;
-&lt;p&gt;MegaQuinone™ is een sojavrij voedingssupplement dat vitamine K2 (als menachinon-7, MenaquinGold®, 160 µg) en vitamine K1 (als fyllochinon, 100 µg) levert, met zink (als zinkbisglycinaat, 15 mg) en magnesium.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Vitamine K2 (als menachinon-7 [MK-7, Megachinon]) 160 µg&lt;br&gt;Vitamine K1 100 µg 83% (RI)&lt;br&gt;Magnesium (als magnesiumglycinaat) 36 mg 9% (RI)&lt;br&gt;Zink (als zinkbisglycinaat) 15 mg 136% (RI)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Cellulose, plantaardige capsule (cellulose en water)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Leeftijden 5+: Neem dagelijks 1 capsule bij een maaltijd, of zoals voorgeschreven door uw arts.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Als u antistollings- of bloedplaatjesaggregatieremmers en/of andere medicijnen gebruikt, raadpleeg dan uw arts voordat u dit product inneemt.
-Als u zwanger bent of borstvoeding geeft, medicijnen gebruikt of een medische aandoening heeft, raadpleeg dan uw arts voordat u dit product gebruikt.
-Buiten bereik van kinderen houden.
-Niet gebruiken als de veiligheidsverzegeling is verbroken of ontbreekt.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaren op een koele, droge plaats.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
     <sku>TMC-52796</sku>
     <title>Gut-Brain Reset - 60 capsules</title>
     <barcode/>
@@ -338,6 +317,27 @@ Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
 Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>TMC-52374</sku>
+    <title>MegaQuinone K2-7 - 60 Capsules</title>
+    <barcode/>
+    <price>53.89</price>
+    <cost>33.38</cost>
+    <available>true</available>
+    <quantity>67</quantity>
+    <description>&lt;p&gt;MegaQuinone K2-7 is een hooggedoseerde, 100% sojavrije formulering van natuurlijke vitamine K2 (MK-7) geformuleerd voor een optimale gezondheid van botten, zenuwen en hart. Deze formule bevat 160 µg vitamine K2 met vitamine K1 en gechelateerde mineralen voor absorptie.&lt;/p&gt;
+&lt;p&gt;MegaQuinone™ is een sojavrij voedingssupplement dat vitamine K2 (als menachinon-7, MenaquinGold®, 160 µg) en vitamine K1 (als fyllochinon, 100 µg) levert, met zink (als zinkbisglycinaat, 15 mg) en magnesium.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Vitamine K2 (als menachinon-7 [MK-7, Megachinon]) 160 µg&lt;br&gt;Vitamine K1 100 µg 83% (RI)&lt;br&gt;Magnesium (als magnesiumglycinaat) 36 mg 9% (RI)&lt;br&gt;Zink (als zinkbisglycinaat) 15 mg 136% (RI)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Cellulose, plantaardige capsule (cellulose en water)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Leeftijden 5+: Neem dagelijks 1 capsule bij een maaltijd, of zoals voorgeschreven door uw arts.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Als u antistollings- of bloedplaatjesaggregatieremmers en/of andere medicijnen gebruikt, raadpleeg dan uw arts voordat u dit product inneemt.
+Als u zwanger bent of borstvoeding geeft, medicijnen gebruikt of een medische aandoening heeft, raadpleeg dan uw arts voordat u dit product gebruikt.
+Buiten bereik van kinderen houden.
+Niet gebruiken als de veiligheidsverzegeling is verbroken of ontbreekt.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaren op een koele, droge plaats.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>TMC-76196</sku>
@@ -507,18 +507,19 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 90 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>INVKIN90C</sku>
-    <title>Bio.Revive Kinetic - 90 Capsules</title>
+    <sku>INVMIN60C</sku>
+    <title>Bio.Me Mind + Mood - 60 Capsules</title>
     <barcode/>
-    <price>37.91</price>
-    <cost>25.90</cost>
+    <price>46.71</price>
+    <cost>31.49</cost>
     <available>true</available>
-    <quantity>23</quantity>
-    <description>&lt;p&gt;Deze botanische formule, met gemberwortel, citrusbioflavonoïden, ginseng en artisjok, evenals kruiden geïnspireerd op Ayurvedische en Kampo-tradities en solide recent onderzoek, ondersteunt op natuurlijke wijze het bovenste maagdarmkanaal en de darmmotiliteit.&lt;/p&gt;
-&lt;p&gt;Deze botanische formule, met gemberwortel, citrusbioflavonoïden, ginseng en artisjok, evenals kruiden geïnspireerd op Ayurvedische en Kampo-tradities en solide recent onderzoek, ondersteunt op natuurlijke wijze het bovenste maagdarmkanaal en de darmmotiliteit.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Amalaki – 600 mg&lt;br&gt;Haritaki – 500 mg&lt;br&gt;Poria cocos – 390 mg&lt;br&gt;Artichoke leaf powder – 200 mg&lt;br&gt;Zizyphus jujuba – 200 mg&lt;br&gt;Ginger root extract 10:1 – 50 mg&lt;br&gt;Griffonia Seed Extract (99% 5-HTP) – 50 mg&lt;br&gt;MicrobiomeX – 50 mg&lt;br&gt;Liquorice root powder – 20 mg&lt;br&gt;Panax ginseng powder – 20 mg&lt;br&gt;Spirulina&lt;br&gt;Hydroxypropyl Methylcellulose&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Aanbevolen dagelijkse dosis: 3 Capsule&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
+    <quantity>8</quantity>
+    <description>&lt;p&gt;Is een klinisch onderzochte levende bacterie met meerdere stammen die is geformuleerd met biotine om symptoommodulatie van stemmingsonevenwichtigheden zoals angst en depressie te ondersteunen en om stressgerelateerde darmcomplicaties te verminderen.&lt;/p&gt;
+&lt;p&gt;Is een klinisch onderzochte levende bacterie met meerdere stammen die is geformuleerd met biotine om symptoommodulatie van stemmingsonevenwichtigheden zoals angst en depressie te ondersteunen en om stressgerelateerde darmcomplicaties te verminderen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Biotin – 20 µg&lt;br&gt;Cerebiome&lt;br&gt;L. helveticus Rosell-52&lt;br&gt;B. longum Rosell-175&lt;br&gt;B. bifidum Rosell-71&lt;br&gt;L. plantarum Rosell-1012&lt;br&gt;Potato Starch&lt;br&gt;Ascorbic Acid&lt;br&gt;Hydroxypropyl Methylcellulose&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Aanbevolen dagelijkse dosis: 1 Capsule&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Melk, Sojabonen&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>INVGOS90G</sku>
@@ -535,19 +536,18 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>INVMIN60C</sku>
-    <title>Bio.Me Mind + Mood - 60 Capsules</title>
+    <sku>INVKIN90C</sku>
+    <title>Bio.Revive Kinetic - 90 Capsules</title>
     <barcode/>
-    <price>46.71</price>
-    <cost>31.49</cost>
+    <price>37.91</price>
+    <cost>25.90</cost>
     <available>true</available>
-    <quantity>8</quantity>
-    <description>&lt;p&gt;Is een klinisch onderzochte levende bacterie met meerdere stammen die is geformuleerd met biotine om symptoommodulatie van stemmingsonevenwichtigheden zoals angst en depressie te ondersteunen en om stressgerelateerde darmcomplicaties te verminderen.&lt;/p&gt;
-&lt;p&gt;Is een klinisch onderzochte levende bacterie met meerdere stammen die is geformuleerd met biotine om symptoommodulatie van stemmingsonevenwichtigheden zoals angst en depressie te ondersteunen en om stressgerelateerde darmcomplicaties te verminderen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Biotin – 20 µg&lt;br&gt;Cerebiome&lt;br&gt;L. helveticus Rosell-52&lt;br&gt;B. longum Rosell-175&lt;br&gt;B. bifidum Rosell-71&lt;br&gt;L. plantarum Rosell-1012&lt;br&gt;Potato Starch&lt;br&gt;Ascorbic Acid&lt;br&gt;Hydroxypropyl Methylcellulose&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Aanbevolen dagelijkse dosis: 1 Capsule&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Melk, Sojabonen&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
+    <quantity>23</quantity>
+    <description>&lt;p&gt;Deze botanische formule, met gemberwortel, citrusbioflavonoïden, ginseng en artisjok, evenals kruiden geïnspireerd op Ayurvedische en Kampo-tradities en solide recent onderzoek, ondersteunt op natuurlijke wijze het bovenste maagdarmkanaal en de darmmotiliteit.&lt;/p&gt;
+&lt;p&gt;Deze botanische formule, met gemberwortel, citrusbioflavonoïden, ginseng en artisjok, evenals kruiden geïnspireerd op Ayurvedische en Kampo-tradities en solide recent onderzoek, ondersteunt op natuurlijke wijze het bovenste maagdarmkanaal en de darmmotiliteit.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Amalaki – 600 mg&lt;br&gt;Haritaki – 500 mg&lt;br&gt;Poria cocos – 390 mg&lt;br&gt;Artichoke leaf powder – 200 mg&lt;br&gt;Zizyphus jujuba – 200 mg&lt;br&gt;Ginger root extract 10:1 – 50 mg&lt;br&gt;Griffonia Seed Extract (99% 5-HTP) – 50 mg&lt;br&gt;MicrobiomeX – 50 mg&lt;br&gt;Liquorice root powder – 20 mg&lt;br&gt;Panax ginseng powder – 20 mg&lt;br&gt;Spirulina&lt;br&gt;Hydroxypropyl Methylcellulose&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Aanbevolen dagelijkse dosis: 3 Capsule&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>INVMUC90C</sku>
@@ -619,20 +619,6 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>INVEND90C</sku>
-    <title>Bio.Clear Endotox LV - 90 Capsules</title>
-    <barcode/>
-    <price>43.60</price>
-    <cost>28.00</cost>
-    <available>true</available>
-    <quantity>9</quantity>
-    <description>&lt;p&gt;Ondersteuning van de leverfunctie en galproductie en -stroom, wat ook helpt bij de klaring van endotoxinen [lipopolysacchariden (LPS)].&lt;/p&gt;
-&lt;p&gt;Ondersteuning van de leverfunctie en galproductie en -stroom, wat ook helpt bij de klaring van endotoxinen [lipopolysacchariden (LPS)].&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Selenium Yeast – 100000 µg&lt;br&gt;Dandelion root extract 5:1 (3% Vitexin) – 500 mg&lt;br&gt;Burdock root extract 4:1 – 300 mg&lt;br&gt;Hibiscus extract – 250 mg&lt;br&gt;Chlorella – 250 mg&lt;br&gt;Spirulina – 250 mg&lt;br&gt;Artichoke extract 4:1 – 200 mg&lt;br&gt;Milk Thistle extract 40:! – 100 mg&lt;br&gt;Hydroxypropyl Methylcellulose&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Aanbevolen dagelijkse dosis: 3 Capsule&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
     <sku>INVMIC60C</sku>
     <title>Bio.Clear Microbia - 60 Capsules</title>
     <barcode/>
@@ -644,6 +630,20 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;Een botanische mix die is ontworpen om te worden gebruikt in kortetermijnplannen om een dysbiotisch microbioom opnieuw in evenwicht te brengen en om de endogene mechanismen van de gastheer om de microbiële balans te herstellen, te optimaliseren.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Wormwood extract 4:1 – 300 mg&lt;br&gt;Caprylic Acid – 240 mg&lt;br&gt;Pau d&amp;#x27;Arco extract – 200 mg&lt;br&gt;Thyme extract – 200 mg&lt;br&gt;Barberry bark extract – 125 mg&lt;br&gt;Clove bud powder – 120 mg&lt;br&gt;Sage Extract – 100 mg&lt;br&gt;Myrrh extract – 75 mg&lt;br&gt;Hydroxypropyl Methylcellulose&lt;br&gt;Spirulina&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Aanbevolen dagelijkse dosis: 2 Capsule&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>INVEND90C</sku>
+    <title>Bio.Clear Endotox LV - 90 Capsules</title>
+    <barcode/>
+    <price>43.60</price>
+    <cost>28.00</cost>
+    <available>true</available>
+    <quantity>9</quantity>
+    <description>&lt;p&gt;Ondersteuning van de leverfunctie en galproductie en -stroom, wat ook helpt bij de klaring van endotoxinen [lipopolysacchariden (LPS)].&lt;/p&gt;
+&lt;p&gt;Ondersteuning van de leverfunctie en galproductie en -stroom, wat ook helpt bij de klaring van endotoxinen [lipopolysacchariden (LPS)].&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Selenium Yeast – 100000 µg&lt;br&gt;Dandelion root extract 5:1 (3% Vitexin) – 500 mg&lt;br&gt;Burdock root extract 4:1 – 300 mg&lt;br&gt;Hibiscus extract – 250 mg&lt;br&gt;Chlorella – 250 mg&lt;br&gt;Spirulina – 250 mg&lt;br&gt;Artichoke extract 4:1 – 200 mg&lt;br&gt;Milk Thistle extract 40:! – 100 mg&lt;br&gt;Hydroxypropyl Methylcellulose&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Aanbevolen dagelijkse dosis: 3 Capsule&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
@@ -675,20 +675,6 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>INVIBD60C</sku>
-    <title>Bio.Me IB+ - 60 Capsules</title>
-    <barcode/>
-    <price>32.69</price>
-    <cost>20.99</cost>
-    <available>true</available>
-    <quantity>4</quantity>
-    <description>&lt;p&gt;Is een probiotische formulering die de bacteriestammen Enterococcus faecium Rosell-26® (R0026) en Bacillus subtilis Rosell-179® (R0179) bevat&lt;/p&gt;
-&lt;p&gt;Is een probiotische formulering die de bacteriestammen Enterococcus faecium Rosell-26® (R0026) en Bacillus subtilis Rosell-179® (R0179) bevat.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;IBacillus+ Probiotics&lt;br&gt;E. faecium Rosell-26&lt;br&gt;B. subtilis Rosell-179&lt;br&gt;Potato Starch&lt;br&gt;Magnesium Stearate&lt;br&gt;Ascorbic Acid&lt;br&gt;Hydroxypropyl Methylcellulose&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Aanbevolen dagelijkse dosis: 1 Capsule&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
     <sku>INVBAR120G</sku>
     <title>Bio.Me Barrier - 120 g</title>
     <barcode/>
@@ -707,6 +693,20 @@ Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
 Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder · 60 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>INVIBD60C</sku>
+    <title>Bio.Me IB+ - 60 Capsules</title>
+    <barcode/>
+    <price>32.69</price>
+    <cost>20.99</cost>
+    <available>true</available>
+    <quantity>4</quantity>
+    <description>&lt;p&gt;Is een probiotische formulering die de bacteriestammen Enterococcus faecium Rosell-26® (R0026) en Bacillus subtilis Rosell-179® (R0179) bevat&lt;/p&gt;
+&lt;p&gt;Is een probiotische formulering die de bacteriestammen Enterococcus faecium Rosell-26® (R0026) en Bacillus subtilis Rosell-179® (R0179) bevat.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;IBacillus+ Probiotics&lt;br&gt;E. faecium Rosell-26&lt;br&gt;B. subtilis Rosell-179&lt;br&gt;Potato Starch&lt;br&gt;Magnesium Stearate&lt;br&gt;Ascorbic Acid&lt;br&gt;Hydroxypropyl Methylcellulose&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Aanbevolen dagelijkse dosis: 1 Capsule&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>INVOES60C</sku>
@@ -770,7 +770,7 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <price>25.88</price>
     <cost>16.62</cost>
     <available>true</available>
-    <quantity>213</quantity>
+    <quantity>212</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
 
 Veerkrachtige &amp;quot;probiotische&amp;quot; gist heeft geen koeling nodig
@@ -877,6 +877,38 @@ Vrij van: Melk, Ei, Vis, Schelpdieren, Noten, Pinda&amp;#x27;s, Tarwe, Kunstmati
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 90 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
+    <sku>DIM-I3C-CAP</sku>
+    <title>DIM + I3C - 60 Capsules</title>
+    <barcode/>
+    <price>48.37</price>
+    <cost>31.07</cost>
+    <available>true</available>
+    <quantity>121</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Ondersteunende mix van natuurlijke indoolverbindingen
+Kan helpen bij het ondersteunen van een gezond oestrogeenmetabolisme
+Kan helpen bij het ondersteunen van de cellulaire gezondheid
+Kan de gezondheid van de lever helpen ondersteunen&lt;/p&gt;
+&lt;p&gt;DIM + I3C van Seeking Health bevat 400 mg dieet-indolen, van nature voorkomende bestanddelen van kruisbloemige groenten die mogelijk bijdragen aan het gezonde oestrogeenmetabolisme van het lichaam. DIM (diindolylmethaan) is een metabolisch bijproduct van I3C (indol-3-carbinol), een verbinding die voorkomt in broccoli, kool en andere groenten uit de Brassicaceae-familie. Deze bekende indole worden gecombineerd met andere verwante verbindingen om een breed spectrum van ondersteuning te bieden voor de verwerking van oestrogeenmetabolieten, zoals 16-alfa hydroxy-estron. Indolverbindingen kunnen helpen bij het ondersteunen van een normale hormoonstofwisseling en oestrogeenverwerking ten gunste van een gezonde verhouding van oestrogeenmetabolieten.*
+
+Men denkt dat blootstelling aan xenoestrogenen in plastic, evenals veranderingen in hormoonproductie tijdens het ouder worden, kan bijdragen aan een onevenwichtige hormoonspiegel. Indolverbindingen zoals die in DIM + I3C kunnen helpen bij het ondersteunen van de normale hormoonverwerkingsmechanismen van het lichaam, die belangrijk zijn voor het behoud van fysiologische balans. DIM, I3C en andere indolen kunnen ook helpen bij het ondersteunen van normale ontgiftingsprocessen in de lever, regelmatige celcyclusprogressie en gezonde genetische processen.*
+
+Indool-3-carbinol (I3C) breekt gemakkelijk af in aanwezigheid van maagzuur tot diindolylmethaan (DIM). Hoewel diindolylmethaan wordt beschouwd als de voorkeursvorm voor voedingssupplementen, kan een breed scala aan indolen zoals die in DIM + I3C een groter scala aan ondersteuning bieden, die meer lijken op de verscheidenheid aan indoolen die in natuurlijke bronnen voorkomen.*
+
+In combinatie met een gezond dieet en levensstijl kunnen indoolverbindingen, samen met andere voedingsstoffen zoals boor en andere sporenelementen, helpen om een gezonde hormoonbalans te ondersteunen. Het ondersteunen van een goede leverfunctie is ook belangrijk voor het handhaven van een normale hormoonstofwisseling. Voor extra leverondersteuning kunt u onze Calcium D-Glucarate of Levervoedingsstoffen overwegen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;I3C (indol-3-carbinol) 200 mg
+&lt;br&gt;DIM (diindolymethaan) 200 mg
+&lt;br&gt;PQQ (van pyrroloquinoline chinondinatriumzout) 4 mg&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Vegetarische capsule (hydroxypropylmethylcellulose en water) en L-leucine&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 capsule, 1 tot 2 keer per dag of zoals voorgeschreven door uw zorgverlener.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Kinderen en zwangere vrouwen of vrouwen die borstvoeding geven, dienen voor gebruik hun arts te raadplegen. Niet gebruiken als de krimpfolie van de volle fles kapot is of ontbreekt. Raadpleeg voor gebruik een arts als u medicijnen gebruikt (met name oestrogeen of hormonale anticonceptie, of andere medicijnen die door de lever kunnen worden gemetaboliseerd) of als u een behandeling ondergaat voor een medische aandoening.
+Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Soja, Gluten, Kunstmatige Kleurstoffen&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar op een koele, droge plaats (59Â°F-85Â°F) uit de buurt van direct licht. Buiten bereik van kinderen houden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
     <sku>OP-MULTI-ONE-CAP</sku>
     <title>Multivitamin One - 45 capsules</title>
     <barcode/>
@@ -901,38 +933,6 @@ Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
 De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 45 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>DIM-I3C-CAP</sku>
-    <title>DIM + I3C - 60 Capsules</title>
-    <barcode/>
-    <price>48.37</price>
-    <cost>31.07</cost>
-    <available>true</available>
-    <quantity>122</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Ondersteunende mix van natuurlijke indoolverbindingen
-Kan helpen bij het ondersteunen van een gezond oestrogeenmetabolisme
-Kan helpen bij het ondersteunen van de cellulaire gezondheid
-Kan de gezondheid van de lever helpen ondersteunen&lt;/p&gt;
-&lt;p&gt;DIM + I3C van Seeking Health bevat 400 mg dieet-indolen, van nature voorkomende bestanddelen van kruisbloemige groenten die mogelijk bijdragen aan het gezonde oestrogeenmetabolisme van het lichaam. DIM (diindolylmethaan) is een metabolisch bijproduct van I3C (indol-3-carbinol), een verbinding die voorkomt in broccoli, kool en andere groenten uit de Brassicaceae-familie. Deze bekende indole worden gecombineerd met andere verwante verbindingen om een breed spectrum van ondersteuning te bieden voor de verwerking van oestrogeenmetabolieten, zoals 16-alfa hydroxy-estron. Indolverbindingen kunnen helpen bij het ondersteunen van een normale hormoonstofwisseling en oestrogeenverwerking ten gunste van een gezonde verhouding van oestrogeenmetabolieten.*
-
-Men denkt dat blootstelling aan xenoestrogenen in plastic, evenals veranderingen in hormoonproductie tijdens het ouder worden, kan bijdragen aan een onevenwichtige hormoonspiegel. Indolverbindingen zoals die in DIM + I3C kunnen helpen bij het ondersteunen van de normale hormoonverwerkingsmechanismen van het lichaam, die belangrijk zijn voor het behoud van fysiologische balans. DIM, I3C en andere indolen kunnen ook helpen bij het ondersteunen van normale ontgiftingsprocessen in de lever, regelmatige celcyclusprogressie en gezonde genetische processen.*
-
-Indool-3-carbinol (I3C) breekt gemakkelijk af in aanwezigheid van maagzuur tot diindolylmethaan (DIM). Hoewel diindolylmethaan wordt beschouwd als de voorkeursvorm voor voedingssupplementen, kan een breed scala aan indolen zoals die in DIM + I3C een groter scala aan ondersteuning bieden, die meer lijken op de verscheidenheid aan indoolen die in natuurlijke bronnen voorkomen.*
-
-In combinatie met een gezond dieet en levensstijl kunnen indoolverbindingen, samen met andere voedingsstoffen zoals boor en andere sporenelementen, helpen om een gezonde hormoonbalans te ondersteunen. Het ondersteunen van een goede leverfunctie is ook belangrijk voor het handhaven van een normale hormoonstofwisseling. Voor extra leverondersteuning kunt u onze Calcium D-Glucarate of Levervoedingsstoffen overwegen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;I3C (indol-3-carbinol) 200 mg
-&lt;br&gt;DIM (diindolymethaan) 200 mg
-&lt;br&gt;PQQ (van pyrroloquinoline chinondinatriumzout) 4 mg&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Vegetarische capsule (hydroxypropylmethylcellulose en water) en L-leucine&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 capsule, 1 tot 2 keer per dag of zoals voorgeschreven door uw zorgverlener.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Kinderen en zwangere vrouwen of vrouwen die borstvoeding geven, dienen voor gebruik hun arts te raadplegen. Niet gebruiken als de krimpfolie van de volle fles kapot is of ontbreekt. Raadpleeg voor gebruik een arts als u medicijnen gebruikt (met name oestrogeen of hormonale anticonceptie, of andere medicijnen die door de lever kunnen worden gemetaboliseerd) of als u een behandeling ondergaat voor een medische aandoening.
-Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Soja, Gluten, Kunstmatige Kleurstoffen&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar op een koele, droge plaats (59Â°F-85Â°F) uit de buurt van direct licht. Buiten bereik van kinderen houden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>ZINC-CARN-CAP</sku>
@@ -996,7 +996,7 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <price>41.63</price>
     <cost>26.73</cost>
     <available>true</available>
-    <quantity>78</quantity>
+    <quantity>75</quantity>
     <description>&lt;p&gt;Magnesiumglycinaatchelaat: Aan glycine gebonden magnesium ondersteunt een optimale opname en benutting van magnesium, evenals ontspanning en gevoelens van rust. Deze vorm van magnesium wordt goed opgenomen en heeft minder kans op laxerende effecten of gastro-intestinale klachten.†&lt;/p&gt;
 &lt;p&gt;Magnesium Glycinate biedt een biobeschikbare bisglycinaatchelaatvorm van magnesium in een handig poeder. Het poedervormige formaat maakt het gemakkelijk om de portiegrootte aan te passen en indien nodig aan te passen. Het kan worden toegevoegd aan water, sap of je favoriete eten of drinken.
 
@@ -1041,6 +1041,32 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
+    <sku>PHO-SER-CAP</sku>
+    <title>Phosphatidyl Serine - 60 Capsules</title>
+    <barcode/>
+    <price>55.12</price>
+    <cost>35.40</cost>
+    <available>true</available>
+    <quantity>49</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Kan helpen bij het ondersteunen van de cognitieve gezondheid
+Kan helpen bij het ondersteunen van gezonde cellulaire signalering
+Kan helpen bij het ondersteunen van een gezonde stemming
+Kan helpen bij het ondersteunen van een gezond zenuwstelsel&lt;/p&gt;
+&lt;p&gt;Fosfatidylserine van Seeking Health levert 150 mg fosfatidylserine (PS) uit niet-GMO zonnebloemlecithine. Dit natuurlijke fosfolipide kan helpen bij het ondersteunen van de functie van hersenen en zenuwcelmembraan. Het kan ook helpen om neurotransmitters te ondersteunen die betrokken zijn bij leren en geheugenfuncties. Fosfatidylserine kan helpen bij het ondersteunen van een gezonde cellulaire functie, cognitieve gezondheid en een gezond zenuwstelsel.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 capsule met voedsel, op elk moment van de dag of nacht, of zoals voorgeschreven door een zorgverzekeraar.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
     <sku>OXB-125-CAP</sku>
     <title>Ox Bile - 120 capsules</title>
     <barcode/>
@@ -1069,32 +1095,6 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 120 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>PHO-SER-CAP</sku>
-    <title>Phosphatidyl Serine - 60 Capsules</title>
-    <barcode/>
-    <price>55.12</price>
-    <cost>35.40</cost>
-    <available>true</available>
-    <quantity>49</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Kan helpen bij het ondersteunen van de cognitieve gezondheid
-Kan helpen bij het ondersteunen van gezonde cellulaire signalering
-Kan helpen bij het ondersteunen van een gezonde stemming
-Kan helpen bij het ondersteunen van een gezond zenuwstelsel&lt;/p&gt;
-&lt;p&gt;Fosfatidylserine van Seeking Health levert 150 mg fosfatidylserine (PS) uit niet-GMO zonnebloemlecithine. Dit natuurlijke fosfolipide kan helpen bij het ondersteunen van de functie van hersenen en zenuwcelmembraan. Het kan ook helpen om neurotransmitters te ondersteunen die betrokken zijn bij leren en geheugenfuncties. Fosfatidylserine kan helpen bij het ondersteunen van een gezonde cellulaire functie, cognitieve gezondheid en een gezond zenuwstelsel.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 capsule met voedsel, op elk moment van de dag of nacht, of zoals voorgeschreven door een zorgverzekeraar.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
     <sku>MOLY-CAP</sku>
     <title>Molybdenum - 90 capsules</title>
     <barcode/>
@@ -1121,24 +1121,23 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 90 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>ACETYL-CAP</sku>
-    <title>Acetyl-L-Carnitine - 90 capsules</title>
+    <sku>HISTA-90-CAP</sku>
+    <title>DAO Enzyme - 90 Capsules (formerly Histamine Digest™) - 90 capsules</title>
     <barcode/>
-    <price>30.38</price>
-    <cost>19.51</cost>
+    <price>101.25</price>
+    <cost>65.02</cost>
     <available>true</available>
-    <quantity>42</quantity>
+    <quantity>27</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
 
-Ondersteun de energieproductie door te helpen bij het transport van vetzuren
-Zorg voor een gezond metabolisme
-Ondersteun een gezonde hersen- en zenuwstelselfunctie
-Ondersteuning van een gezonde synthese van neurotransmitters&lt;/p&gt;
-&lt;p&gt;Acetyl-L-Carnitine van Seeking Health biedt een meer geconcentreerde dosis L-carnitine dan direct beschikbaar is uit voedingsbronnen, in een biobeschikbare acetylvorm die beter kan worden gebruikt door hersen- en zenuwweefsels. In tegenstelling tot L-carnitine kan acetyl-L-carnitine de bloed-hersenbarrière passeren. L-carnitine is een aminozuur dat van nature door het menselijk lichaam wordt aangemaakt en speelt een rol bij een gezonde energieproductie, de werking van de hersenen en het zenuwstelsel en een gezond vetmetabolisme. Onder omstandigheden van stress, veroudering en ziekte kan het vermogen van het lichaam om L-carnitine en acetyl-L-carnitine aan te maken worden verminderd, waardoor voedingsbronnen belangrijker worden. Weefselconcentraties van L-carnitine nemen af met de leeftijd, waardoor de consumptie van L-carnitine belangrijker wordt voor oudere volwassenen. Acetyl-L-carnitine kan gezond ouder worden en cellulaire gezondheid ondersteunen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Acetyl-L-carnitine (as acetyl-L-carnitine hyrdrochloride) 500 mg&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Capsule (hypromellose, water), ascorbylpalmitaat, microkristallijne cellulose, L-leucine, silica.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; &amp;#x27;s Ochtends voor het sporten 1 capsule, met afstand tot voedsel of zoals door een therapeut voorgeschreven. Niet binnen 5 uur voor het slapengaan innemen, omdat dit de slaap kan verstoren.&lt;/p&gt;
+Comfort en opluchting na het eten van voedingsmiddelen met veel histamine
+Gepatenteerde enzymformule vult Dao in uw buik aan
+Geweldig voor histamine -intolerantieprotocollen&lt;/p&gt;
+&lt;p&gt;Histamine Digest™️ bevat DAOgest®. Dit gepatenteerde enzym, afgeleid van varkensnierextract, ondersteunt de gezonde en snelle afbraak van histamine in veel delen van het lichaam - vooral de dunne darm, dikke darm, placenta, nieren, appendix, testis en prostaat.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;DAOgest® varkensnierextract (Diamine Oxidase Activity 30.000 HDU) 4,2 mg ✝&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Microkristallijne cellulose, vegetarische capsule (hypromellose, water, gellangom), ascorbylpalmitaat.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Naar behoefte 1 capsule voor het eten en drinken of zoals door een therapeut voorgeschreven.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
 Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
@@ -1153,7 +1152,7 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
     <price>45.00</price>
     <cost>28.90</cost>
     <available>true</available>
-    <quantity>77</quantity>
+    <quantity>76</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
 
 Comfort en opluchting na het eten van voedingsmiddelen met veel histamine
@@ -1172,23 +1171,24 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>HISTA-90-CAP</sku>
-    <title>DAO Enzyme - 90 Capsules (formerly Histamine Digest™) - 90 capsules</title>
+    <sku>ACETYL-CAP</sku>
+    <title>Acetyl-L-Carnitine - 90 capsules</title>
     <barcode/>
-    <price>101.25</price>
-    <cost>65.02</cost>
+    <price>30.38</price>
+    <cost>19.51</cost>
     <available>true</available>
-    <quantity>27</quantity>
+    <quantity>42</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
 
-Comfort en opluchting na het eten van voedingsmiddelen met veel histamine
-Gepatenteerde enzymformule vult Dao in uw buik aan
-Geweldig voor histamine -intolerantieprotocollen&lt;/p&gt;
-&lt;p&gt;Histamine Digest™️ bevat DAOgest®. Dit gepatenteerde enzym, afgeleid van varkensnierextract, ondersteunt de gezonde en snelle afbraak van histamine in veel delen van het lichaam - vooral de dunne darm, dikke darm, placenta, nieren, appendix, testis en prostaat.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;DAOgest® varkensnierextract (Diamine Oxidase Activity 30.000 HDU) 4,2 mg ✝&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Microkristallijne cellulose, vegetarische capsule (hypromellose, water, gellangom), ascorbylpalmitaat.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Naar behoefte 1 capsule voor het eten en drinken of zoals door een therapeut voorgeschreven.&lt;/p&gt;
+Ondersteun de energieproductie door te helpen bij het transport van vetzuren
+Zorg voor een gezond metabolisme
+Ondersteun een gezonde hersen- en zenuwstelselfunctie
+Ondersteuning van een gezonde synthese van neurotransmitters&lt;/p&gt;
+&lt;p&gt;Acetyl-L-Carnitine van Seeking Health biedt een meer geconcentreerde dosis L-carnitine dan direct beschikbaar is uit voedingsbronnen, in een biobeschikbare acetylvorm die beter kan worden gebruikt door hersen- en zenuwweefsels. In tegenstelling tot L-carnitine kan acetyl-L-carnitine de bloed-hersenbarrière passeren. L-carnitine is een aminozuur dat van nature door het menselijk lichaam wordt aangemaakt en speelt een rol bij een gezonde energieproductie, de werking van de hersenen en het zenuwstelsel en een gezond vetmetabolisme. Onder omstandigheden van stress, veroudering en ziekte kan het vermogen van het lichaam om L-carnitine en acetyl-L-carnitine aan te maken worden verminderd, waardoor voedingsbronnen belangrijker worden. Weefselconcentraties van L-carnitine nemen af met de leeftijd, waardoor de consumptie van L-carnitine belangrijker wordt voor oudere volwassenen. Acetyl-L-carnitine kan gezond ouder worden en cellulaire gezondheid ondersteunen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Acetyl-L-carnitine (as acetyl-L-carnitine hyrdrochloride) 500 mg&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Capsule (hypromellose, water), ascorbylpalmitaat, microkristallijne cellulose, L-leucine, silica.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; &amp;#x27;s Ochtends voor het sporten 1 capsule, met afstand tot voedsel of zoals door een therapeut voorgeschreven. Niet binnen 5 uur voor het slapengaan innemen, omdat dit de slaap kan verstoren.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
 Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
@@ -1259,6 +1259,62 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Liquid · 900 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
+    <sku>ASH-CAP</sku>
+    <title>Ashwagandha - 60 capsules</title>
+    <barcode/>
+    <price>30.38</price>
+    <cost>19.51</cost>
+    <available>true</available>
+    <quantity>26</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Kan de gezonde reactie van het lichaam op stress helpen ondersteunen
+Kan de gezondheid van de klieren helpen ondersteunen
+Kan helpen bij het ondersteunen van een gezonde stemming
+Kan helpen bij het ondersteunen van een gezond immuunsysteem&lt;/p&gt;
+&lt;p&gt;Ashwagandha van Seeking Health is geformuleerd met een gestandaardiseerd ashwagandha-extract dat 467 mg ashwagandha levert, inclusief 4,5% withanoliden of actieve bestanddelen. Dit kruid, ook bekend als winterkers, wordt in de Ayurvedische geneeskunde gebruikt om vitaliteit, een lang leven en energie te bevorderen. De actieve bestanddelen in Ashwagandha bieden een breed scala aan voordelen en kunnen helpen bij het ondersteunen van een gezonde immuunfunctie, een gezond humeur, evenwichtige stressniveaus en een normale schildklierfunctie. Deze withanolideverbindingen helpen het lichaam bij het weerstaan van stress.
+
+Cortisol is een bijnierhormoon dat in verband is gebracht met door vrije radicalen veroorzaakte schade aan zenuwcellen, wat na verloop van tijd kan leiden tot cognitieve achteruitgang met de leeftijd. Ashwagandha kan de afgifte van cortisol door het lichaam helpen ondersteunen, wat op zijn beurt de gezondheid van neuronale cellen kan ondersteunen. Deze zeer functionele plant wordt ook in verband gebracht met een gezond energiemetabolisme, gezonde immuunresponsen en kan normale ontstekingsreactiemechanismen ondersteunen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Ashwagandha-extract KSM-66® (Withania somnifera) (van wortel gestandaardiseerd op 4,5% withanoliden) 467 mg ✝&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Capsule (hypromellose, water), ascorbylpalmitaat.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 capsule met of zonder voedsel of zoals door een therapeut voorgeschreven.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>PB-FIDO-CAP</sku>
+    <title>ProBiota Bifidobacterium - 60 capsules</title>
+    <barcode/>
+    <price>55.12</price>
+    <cost>35.40</cost>
+    <available>true</available>
+    <quantity>45</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Broad-spectrum blend van 7 Bifidobacterium-stammen
+Bevat geen prebiotica
+Bevat geen lactobacillus -stammen
+Kan helpen bij het ondersteunen van een gezond immuunsysteem&lt;/p&gt;
+&lt;p&gt;ProBiota Bifidobacterium van Seeking Health levert 12 miljard KVE van zeven uitgebreid onderzochte bifidobacterium-stammen die voornamelijk voorkomen in de slijmvliesbekleding nabij het eindpunt van de dunne darm, de dikke darm en het urogenitale kanaal. Deze specifieke bifidobacterium-stammen kunnen helpen bij het creëren van een evenwichtig darmmilieu door ongewenste of schadelijke bacteriën te verdringen en azijnzuur en melkzuur te produceren die de groei van onvriendelijke flora kunnen helpen remmen.
+ 
+ProBiota Bifidobacterium zit in zuurbestendige capsules voor een optimale afgifte aan de dikke darm en is vrij van prebiotica om mensen te ondersteunen die gevoelig zijn voor specifieke zetmelen en vezels. Omdat dit product uitsluitend uit bifidobacteriën bestaat, kan het ideaal zijn voor diegenen die zich zorgen maken over de mogelijke histamineproducerende activiteit van bepaalde stammen van lactobacillus-bacteriën.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Probiotische mix van Bifidobacterium-soorten 12 miljard KVE 151 mg ✝&lt;br&gt;- Bifidobacterium longum (Bl-05)&lt;br&gt;- Bifidobacterium bifidum/lactis (Bb-02)&lt;br&gt;- Bifidobacterium infantis (Bi-26)&lt;br&gt;- Bifidobacterium bifidum (Bb-06)&lt;br&gt;- Bifidobacterium lactis (Bi-07)&lt;br&gt;- Bifidobacterium lactis (Bl-04)&lt;br&gt;- Bifidobacterium breve (Bb-018)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Microkristallijne cellulose, vegetarische capsule (hypromellose, water, gellangom), L-leucine.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Dagelijks 1 capsule na het avondeten of zoals door een therapeut voorgeschreven. Capsules kunnen worden geopend en in een hap voedsel worden gemengd.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
     <sku>BCOM-CAP</sku>
     <title>B Complex Plus - 100 Capsules</title>
     <barcode/>
@@ -1294,60 +1350,83 @@ Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Soja, Glu
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 100 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>PB-FIDO-CAP</sku>
-    <title>ProBiota Bifidobacterium - 60 capsules</title>
+    <sku>LIV-NUT-CAP</sku>
+    <title>Liver Nutrients - 60 Capsules</title>
     <barcode/>
-    <price>55.12</price>
-    <cost>35.40</cost>
+    <price>32.62</price>
+    <cost>20.95</cost>
     <available>true</available>
-    <quantity>46</quantity>
+    <quantity>22</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
 
-Broad-spectrum blend van 7 Bifidobacterium-stammen
-Bevat geen prebiotica
-Bevat geen lactobacillus -stammen
-Kan helpen bij het ondersteunen van een gezond immuunsysteem&lt;/p&gt;
-&lt;p&gt;ProBiota Bifidobacterium van Seeking Health levert 12 miljard KVE van zeven uitgebreid onderzochte bifidobacterium-stammen die voornamelijk voorkomen in de slijmvliesbekleding nabij het eindpunt van de dunne darm, de dikke darm en het urogenitale kanaal. Deze specifieke bifidobacterium-stammen kunnen helpen bij het creëren van een evenwichtig darmmilieu door ongewenste of schadelijke bacteriën te verdringen en azijnzuur en melkzuur te produceren die de groei van onvriendelijke flora kunnen helpen remmen.
- 
-ProBiota Bifidobacterium zit in zuurbestendige capsules voor een optimale afgifte aan de dikke darm en is vrij van prebiotica om mensen te ondersteunen die gevoelig zijn voor specifieke zetmelen en vezels. Omdat dit product uitsluitend uit bifidobacteriën bestaat, kan het ideaal zijn voor diegenen die zich zorgen maken over de mogelijke histamineproducerende activiteit van bepaalde stammen van lactobacillus-bacteriën.&lt;/p&gt;
+Kan helpen bij het ondersteunen van de natuurlijke afweer van het lichaam tegen vrije radicalen
+Kan helpen bij het ondersteunen van een gezonde leverfunctie
+Kan helpen bij het ondersteunen van de normale productie en verwerking van vitamine C en E en glutathion
+Kan helpen bij het ondersteunen van een normale galfunctie&lt;/p&gt;
+&lt;p&gt;Liver Nutrients is een geavanceerde formule die is ontworpen om hepatische biotransformatie en cellulaire integriteit te ondersteunen. Het bevat Siliphos®, een gepatenteerd fytosomaal mariadistelextract dat gebruik maakt van fosfolipide-complextechnologie om de biobeschikbaarheid van silybine aanzienlijk te verbeteren. De opname van belangrijke biochemische voorlopers zorgt voor een synergetische benadering om de primaire antioxidanten en metabole routes van het lichaam te behouden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Probiotische mix van Bifidobacterium-soorten 12 miljard KVE 151 mg ✝&lt;br&gt;- Bifidobacterium longum (Bl-05)&lt;br&gt;- Bifidobacterium bifidum/lactis (Bb-02)&lt;br&gt;- Bifidobacterium infantis (Bi-26)&lt;br&gt;- Bifidobacterium bifidum (Bb-06)&lt;br&gt;- Bifidobacterium lactis (Bi-07)&lt;br&gt;- Bifidobacterium lactis (Bl-04)&lt;br&gt;- Bifidobacterium breve (Bb-018)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Microkristallijne cellulose, vegetarische capsule (hypromellose, water, gellangom), L-leucine.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Dagelijks 1 capsule na het avondeten of zoals door een therapeut voorgeschreven. Capsules kunnen worden geopend en in een hap voedsel worden gemengd.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 capsule na het avondeten, of zoals voorgeschreven door een zorgverlener.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
 Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
+Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>ASH-CAP</sku>
-    <title>Ashwagandha - 60 capsules</title>
+    <sku>OP-FISH-SG</sku>
+    <title>Fish Oil - 60 softgels</title>
+    <barcode/>
+    <price>50.62</price>
+    <cost>32.51</cost>
+    <available>true</available>
+    <quantity>41</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Kan helpen om de gezondheid van de gewrichten te ondersteunen
+Kan helpen om gezonde celmembranen te ondersteunen
+Kan helpen om de cognitieve gezondheid te ondersteunen
+Kan helpen om de cardiovasculaire gezondheid te ondersteunen&lt;/p&gt;
+&lt;p&gt;Visolie van Seeking Health bevat door derden getest, zuiver koudwater-Noorse visolie. Het is IFOS-gecertificeerd voor onberispelijke normen op het gebied van zuiverheid, netheid en stabiliteit. Eén softgel bevat 400 mg EPA en 400 mg DHA. Daarnaast wordt lipase aan de formule toegevoegd om vetten af te breken tot vetzuren en glycerol, wat de vetvertering bevordert. Citroenolie ondersteunt de versheid van de visolie en zorgt voor een aangename softgel.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 softgel bij een maaltijd of zoals voorgeschreven door een zorgverlener.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Softgel · 60 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>AB12L5-LOZ</sku>
+    <title>Methyl B12 with L-Methylfolate - 60 lozenges</title>
     <barcode/>
     <price>30.38</price>
     <cost>19.51</cost>
-    <available>true</available>
-    <quantity>26</quantity>
+    <available>false</available>
+    <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
 
-Kan de gezonde reactie van het lichaam op stress helpen ondersteunen
-Kan de gezondheid van de klieren helpen ondersteunen
-Kan helpen bij het ondersteunen van een gezonde stemming
-Kan helpen bij het ondersteunen van een gezond immuunsysteem&lt;/p&gt;
-&lt;p&gt;Ashwagandha van Seeking Health is geformuleerd met een gestandaardiseerd ashwagandha-extract dat 467 mg ashwagandha levert, inclusief 4,5% withanoliden of actieve bestanddelen. Dit kruid, ook bekend als winterkers, wordt in de Ayurvedische geneeskunde gebruikt om vitaliteit, een lang leven en energie te bevorderen. De actieve bestanddelen in Ashwagandha bieden een breed scala aan voordelen en kunnen helpen bij het ondersteunen van een gezonde immuunfunctie, een gezond humeur, evenwichtige stressniveaus en een normale schildklierfunctie. Deze withanolideverbindingen helpen het lichaam bij het weerstaan van stress.
+Biologisch beschikbaar, gemethyleerd foliumzuur en B12 in een goed opneembare zuigtablet
+Ondersteuning voor krachtige methylering, homocysteïne en MTHFR
+Ondersteunt optimale mentale helderheid en de gezondheid van de hersenen&lt;/p&gt;
+&lt;p&gt;Methyl B12 with L-Methylfolate van Seeking Health levert 1360 µg DFE puur L-methylfolaat in zuigtabletten, samen met twee actieve vormen van vitamine B12. Als co-enzymvormen zijn methylcobalamine en adenosylcobalamine de vormen die nodig zijn voor bepaalde B12-afhankelijke enzymen en reacties in het lichaam. L-5-methyltetrahydrofolaat is ook een actieve vorm van foliumzuur - de meest voorkomende vorm van foliumzuur in het lichaam in plasma.
 
-Cortisol is een bijnierhormoon dat in verband is gebracht met door vrije radicalen veroorzaakte schade aan zenuwcellen, wat na verloop van tijd kan leiden tot cognitieve achteruitgang met de leeftijd. Ashwagandha kan de afgifte van cortisol door het lichaam helpen ondersteunen, wat op zijn beurt de gezondheid van neuronale cellen kan ondersteunen. Deze zeer functionele plant wordt ook in verband gebracht met een gezond energiemetabolisme, gezonde immuunresponsen en kan normale ontstekingsreactiemechanismen ondersteunen.&lt;/p&gt;
+Vitamine B12 helpt bij de vorming van gezonde rode bloedcellen, energieproductie, ondersteuning van het zenuwstelsel, cognitieve functie en homocysteïneregulatie. Foliumzuur als L-5-MTHF is ook betrokken bij het homocysteïnemetabolisme en ondersteunt efficiënt methylering, DNA-biosynthese en de werking van het zenuwstelsel.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Ashwagandha-extract KSM-66® (Withania somnifera) (van wortel gestandaardiseerd op 4,5% withanoliden) 467 mg ✝&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Capsule (hypromellose, water), ascorbylpalmitaat.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 capsule met of zonder voedsel of zoals door een therapeut voorgeschreven.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Foliumzuur (als Quatrefolic® (6S)-5-methyltetrahydrofolaat glucosaminezout) 1360 µg DFE 340%&lt;br&gt;Vitamine B12 (als MECOBALACTIVE® methylcabalamin en adenosylcobalamine) 1000 µg 41667%&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Xylitol, ascorbylpalmitaat, natuurlijke kersensmaak, silica.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Dagelijks 1 zuigtablet voor het slikken langzaam laten oplossen, of zoals door een therapeut voorgeschreven. Zuigtabletten kunnen in kleinere stukjes worden gebroken als een lagere dosering gewenst is. Niet binnen 5 uur voor het slapengaan innemen, omdat dit de slaap kan verstoren.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
 Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
 De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Lozenge · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>HOMO-PLUS-CAP</sku>
@@ -1387,83 +1466,59 @@ Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Soja, Glu
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>LIV-NUT-CAP</sku>
-    <title>Liver Nutrients - 60 Capsules</title>
+    <sku>COQ-CAP</sku>
+    <title>CoQ10 - 60 capsules</title>
     <barcode/>
-    <price>32.62</price>
-    <cost>20.95</cost>
+    <price>66.37</price>
+    <cost>42.62</cost>
     <available>true</available>
-    <quantity>22</quantity>
+    <quantity>12</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
 
-Kan helpen bij het ondersteunen van de natuurlijke afweer van het lichaam tegen vrije radicalen
-Kan helpen bij het ondersteunen van een gezonde leverfunctie
-Kan helpen bij het ondersteunen van de normale productie en verwerking van vitamine C en E en glutathion
-Kan helpen bij het ondersteunen van een normale galfunctie&lt;/p&gt;
-&lt;p&gt;Liver Nutrients is een geavanceerde formule die is ontworpen om hepatische biotransformatie en cellulaire integriteit te ondersteunen. Het bevat Siliphos®, een gepatenteerd fytosomaal mariadistelextract dat gebruik maakt van fosfolipide-complextechnologie om de biobeschikbaarheid van silybine aanzienlijk te verbeteren. De opname van belangrijke biochemische voorlopers zorgt voor een synergetische benadering om de primaire antioxidanten en metabole routes van het lichaam te behouden.&lt;/p&gt;
+Kan helpen bij het ondersteunen van de normale cellulaire energieproductie
+Kan de cardiovasculaire gezondheid helpen ondersteunen
+Kan helpen bij het ondersteunen van de cellulaire gezondheid en integriteit
+Kan helpen bij het ondersteunen van de gezonde afweer van het lichaam tegen vrije radicalen&lt;/p&gt;
+&lt;p&gt;Co-enzym Q10 (CoQ10) heeft krachtige antioxiderende eigenschappen in het lichaam. De niveaus nemen echter af naarmate we ouder worden en met bepaalde cholesterolverlagende medicijnen. Als voedingssupplement is bekend dat reguliere kristallijne CoQ10-supplementen slecht worden opgenomen.
+
+CoQ10 levert 100 mg van een vorm van co-enzym Q10 (CoQ10) genaamd MicroActive®. Zowel klinische studies bij dieren als bij mensen tonen aan dat de absorptie beter is dan die van gewone kristallijne CoQ10.
+
+Terwijl normale CoQ10-supplementen in lipiden oplosbaar zijn, maakt MicroActive® gebruik van dextrinebolletjes om de CoQ10 te omringen, waardoor het zowel in water oplosbare als in vet oplosbare eigenschappen heeft. Dit verhoogt het vermogen van CoQ10 om zowel door het menselijk lichaam te worden opgenomen als gebruikt.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 capsule na het avondeten, of zoals voorgeschreven door een zorgverlener.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem op elk moment van de dag 1 capsule met voedsel of zoals door een therapeut voorgeschreven.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
 Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
+De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>AB12L5-LOZ</sku>
-    <title>Methyl B12 with L-Methylfolate - 60 lozenges</title>
+    <sku>AB12LD-LOZ</sku>
+    <title>Methyl B12 1000 - 60 lozenges</title>
     <barcode/>
-    <price>30.38</price>
-    <cost>19.51</cost>
+    <price>22.50</price>
+    <cost>14.45</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
 
-Biologisch beschikbaar, gemethyleerd foliumzuur en B12 in een goed opneembare zuigtablet
-Ondersteuning voor krachtige methylering, homocysteïne en MTHFR
-Ondersteunt optimale mentale helderheid en de gezondheid van de hersenen&lt;/p&gt;
-&lt;p&gt;Methyl B12 with L-Methylfolate van Seeking Health levert 1360 µg DFE puur L-methylfolaat in zuigtabletten, samen met twee actieve vormen van vitamine B12. Als co-enzymvormen zijn methylcobalamine en adenosylcobalamine de vormen die nodig zijn voor bepaalde B12-afhankelijke enzymen en reacties in het lichaam. L-5-methyltetrahydrofolaat is ook een actieve vorm van foliumzuur - de meest voorkomende vorm van foliumzuur in het lichaam in plasma.
-
-Vitamine B12 helpt bij de vorming van gezonde rode bloedcellen, energieproductie, ondersteuning van het zenuwstelsel, cognitieve functie en homocysteïneregulatie. Foliumzuur als L-5-MTHF is ook betrokken bij het homocysteïnemetabolisme en ondersteunt efficiënt methylering, DNA-biosynthese en de werking van het zenuwstelsel.&lt;/p&gt;
+Biologisch beschikbare B12 in een heerlijke zuigmond
+Gezonde methylering en MTHFR-ondersteuning
+Bevordert een gezond homocysteïnegehalte&lt;/p&gt;
+&lt;p&gt;Active B12 1000 van Seeking Health biedt twee actieve &amp;quot;co-enzym&amp;quot; vormen van vitamine B12, methylcobalamine en adenosylcobalamine, in een lagere dosis van 1.000 µg (1 mg) per zuigtablet. Als &amp;quot;co-enzym&amp;quot; -vormen zijn methylcobalamine en adenosylcobalamine de vormen die nodig zijn voor bepaalde B12-afhankelijke enzymen en reacties in het lichaam. Vitamine B12 is nodig voor een goede vorming van rode bloedcellen, neurologische functie en DNA-synthese. Vitamine B12 functioneert als cofactor voor methioninesynthase en L-methylmalonyl-CoA-mutase. Methioninesynthase katalyseert de omzetting van homocysteïne in methionine. Methionine is nodig voor de vorming van SAMe (S-adenosylmethionine), een belangrijke methyldonor.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Foliumzuur (als Quatrefolic® (6S)-5-methyltetrahydrofolaat glucosaminezout) 1360 µg DFE 340%&lt;br&gt;Vitamine B12 (als MECOBALACTIVE® methylcabalamin en adenosylcobalamine) 1000 µg 41667%&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Xylitol, ascorbylpalmitaat, natuurlijke kersensmaak, silica.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Dagelijks 1 zuigtablet voor het slikken langzaam laten oplossen, of zoals door een therapeut voorgeschreven. Zuigtabletten kunnen in kleinere stukjes worden gebroken als een lagere dosering gewenst is. Niet binnen 5 uur voor het slapengaan innemen, omdat dit de slaap kan verstoren.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Dagelijks 1 zuigtablet of zoals door een therapeut voorgeschreven. De zuigtablet kan in kleinere stukjes worden gebroken als een lagere dosering gewenst is. Niet binnen 5 uur voor het slapengaan innemen, omdat dit de slaap kan verstoren.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
 Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
 De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Lozenge · 60 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>OP-FISH-SG</sku>
-    <title>Fish Oil - 60 softgels</title>
-    <barcode/>
-    <price>50.62</price>
-    <cost>32.51</cost>
-    <available>true</available>
-    <quantity>41</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Kan helpen om de gezondheid van de gewrichten te ondersteunen
-Kan helpen om gezonde celmembranen te ondersteunen
-Kan helpen om de cognitieve gezondheid te ondersteunen
-Kan helpen om de cardiovasculaire gezondheid te ondersteunen&lt;/p&gt;
-&lt;p&gt;Visolie van Seeking Health bevat door derden getest, zuiver koudwater-Noorse visolie. Het is IFOS-gecertificeerd voor onberispelijke normen op het gebied van zuiverheid, netheid en stabiliteit. Eén softgel bevat 400 mg EPA en 400 mg DHA. Daarnaast wordt lipase aan de formule toegevoegd om vetten af te breken tot vetzuren en glycerol, wat de vetvertering bevordert. Citroenolie ondersteunt de versheid van de visolie en zorgt voor een aangename softgel.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 softgel bij een maaltijd of zoals voorgeschreven door een zorgverlener.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Softgel · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>ADR-NUT-CAP</sku>
@@ -1509,61 +1564,6 @@ Cordyceps is een schimmel die nauw verwant is aan paddenstoelen en die polysacch
 Vrij van: Zuivel, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Soja&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op een koele, droge plaats buiten het bereik van kinderen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>AB12LD-LOZ</sku>
-    <title>Methyl B12 1000 - 60 lozenges</title>
-    <barcode/>
-    <price>22.50</price>
-    <cost>14.45</cost>
-    <available>false</available>
-    <quantity>0</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Biologisch beschikbare B12 in een heerlijke zuigmond
-Gezonde methylering en MTHFR-ondersteuning
-Bevordert een gezond homocysteïnegehalte&lt;/p&gt;
-&lt;p&gt;Active B12 1000 van Seeking Health biedt twee actieve &amp;quot;co-enzym&amp;quot; vormen van vitamine B12, methylcobalamine en adenosylcobalamine, in een lagere dosis van 1.000 µg (1 mg) per zuigtablet. Als &amp;quot;co-enzym&amp;quot; -vormen zijn methylcobalamine en adenosylcobalamine de vormen die nodig zijn voor bepaalde B12-afhankelijke enzymen en reacties in het lichaam. Vitamine B12 is nodig voor een goede vorming van rode bloedcellen, neurologische functie en DNA-synthese. Vitamine B12 functioneert als cofactor voor methioninesynthase en L-methylmalonyl-CoA-mutase. Methioninesynthase katalyseert de omzetting van homocysteïne in methionine. Methionine is nodig voor de vorming van SAMe (S-adenosylmethionine), een belangrijke methyldonor.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Dagelijks 1 zuigtablet of zoals door een therapeut voorgeschreven. De zuigtablet kan in kleinere stukjes worden gebroken als een lagere dosering gewenst is. Niet binnen 5 uur voor het slapengaan innemen, omdat dit de slaap kan verstoren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Lozenge · 60 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>COQ-CAP</sku>
-    <title>CoQ10 - 60 capsules</title>
-    <barcode/>
-    <price>66.37</price>
-    <cost>42.62</cost>
-    <available>true</available>
-    <quantity>12</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Kan helpen bij het ondersteunen van de normale cellulaire energieproductie
-Kan de cardiovasculaire gezondheid helpen ondersteunen
-Kan helpen bij het ondersteunen van de cellulaire gezondheid en integriteit
-Kan helpen bij het ondersteunen van de gezonde afweer van het lichaam tegen vrije radicalen&lt;/p&gt;
-&lt;p&gt;Co-enzym Q10 (CoQ10) heeft krachtige antioxiderende eigenschappen in het lichaam. De niveaus nemen echter af naarmate we ouder worden en met bepaalde cholesterolverlagende medicijnen. Als voedingssupplement is bekend dat reguliere kristallijne CoQ10-supplementen slecht worden opgenomen.
-
-CoQ10 levert 100 mg van een vorm van co-enzym Q10 (CoQ10) genaamd MicroActive®. Zowel klinische studies bij dieren als bij mensen tonen aan dat de absorptie beter is dan die van gewone kristallijne CoQ10.
-
-Terwijl normale CoQ10-supplementen in lipiden oplosbaar zijn, maakt MicroActive® gebruik van dextrinebolletjes om de CoQ10 te omringen, waardoor het zowel in water oplosbare als in vet oplosbare eigenschappen heeft. Dit verhoogt het vermogen van CoQ10 om zowel door het menselijk lichaam te worden opgenomen als gebruikt.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem op elk moment van de dag 1 capsule met voedsel of zoals door een therapeut voorgeschreven.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>HB12FA-LOZ</sku>
@@ -1615,6 +1615,59 @@ Kan helpen bij het ondersteunen van gezonde energieniveaus*&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Niacine (als inositolhexanicotinaat) 25 mg 156%&lt;br&gt;Magnesium (als di-magnesiummalaat (Albion)) 125 mg 30%&lt;br&gt;Chloride (uit Himalyan roze zout) 233 mg 10%&lt;br&gt;Natrium (uit Himalyan roze zout) 150 mg 7%&lt;br&gt;Kalium (als kaliumbicarbonaat) 500 mg 11%&lt;br&gt;Hydratatie Blend (creatine (als creatine monohydraat / taurine / PeakATP® / adenosine 5&amp;#x27;-trifosfaat) 1.6 g ✝&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Appelzuur, natuurlijke aroma&amp;#x27;s, ascorbinezuur, monniksvruchtextract.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Voeg 1 maatlepel toe aan 250 ml water of zoals door een therapeut voorgeschreven. Voor het beste resultaat een kleine slok nemen, vasthouden en dan doorslikken. Niet binnen 2 uur voor het slapengaan innemen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur. Voor versheid, gebruik binnen 60 dagen na opening.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder · 30 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>GI-PLUS-P-POW</sku>
+    <title>Gut Nutrients - 232 g powder</title>
+    <barcode/>
+    <price>76.50</price>
+    <cost>49.13</cost>
+    <available>false</available>
+    <quantity>0</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+Krachtige kruid- en voedingsmengsel ondersteunt de darmgezondheid
+L-Glutamine ondersteunt de gezondheid van de darm voering en normale reparatie
+Ondersteunt gezonde spijsvertering en darmmotiliteit&lt;/p&gt;
+&lt;p&gt;Gut Nutrients biedt een krachtige mix van kruiden en voedingsstoffen die synergetisch een gezonde spijsvertering, maag-darm-barrière en de werking van het immuunsysteem ondersteunen. L-Glutamine is toegevoegd voor een betere ondersteuning van de darmwand.  Het poeder heeft een aangename natuurlijke perziksmaak en mengt gemakkelijk in water.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Zink (als zink L-carnosine) 21 mg 191%&lt;br&gt;Molybdeen (als molybdeenglycinaatchelaat Albion®️) 50 µg 111%&lt;br&gt;L-glutamine 1,5 g ✝&lt;br&gt;N-acetyl-D-glucosamine 1 g ✝&lt;br&gt;Citrusvezel (van grapefruit Citrus paradisi) (pectine van heel fruit) 1 g ✝&lt;br&gt;Gedeglycyrrhizineerd dropextract (Glycyrhiza glabra-wortel)(3% glycyrrhizninezuur) 500 mg ✝&lt;br&gt;Aloë vera 200:1 Waterig extract (Aloë barbadensis bladgel) 350 mg ✝&lt;br&gt;Kattenklauwextract (Uncaria tomentosa-schors) 350 mg ✝&lt;br&gt;Curcuminoïden (uit kurkuma-extract Curcuma longa wortelstok) 250 mg ✝&lt;br&gt;Gladde iep (Ulmus rubra schors) 250 mg ✝&lt;br&gt;Quercetine (als quercetinedihydraat uit Dimorphandra molis pod) 250 mg ✝&lt;br&gt;Methylsulfonylmethaan (MSM) 250 mg ✝&lt;br&gt;Brandnetel extract (Urtica dioica bladeren)(1% silica) 250 mg ✝&lt;br&gt;Heemst (Althaea officinalis wortel) 200 mg ✝&lt;br&gt;L-carnosine (uit zink L-carnosine) 76 mg ✝&lt;br&gt;Mariadistel extract (Silybum marianum zaden) (80% silymarine) 50 mg ✝&lt;br&gt;Glucoraphanine (uit extract van broccolizaad) (Brassica oleracea zaad TrueBroc®) 18 mg ✝&lt;br&gt;Superoxide Dismutase (SOD) (van Extramel® M meloenextract Cucumis melo pulp) 7 mg (100 IE) ✝&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Appelzuur, natuurlijke aroma&amp;#x27;s, biologisch extract van monniksvrucht.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Meng 2 maatschepjes in een waterfles van een liter en drink de hele dag door tussen de maaltijden (niet met voedsel) of zoals door een therapeut voorgeschreven. Niet gebruiken binnen drie uur voor het slapengaan. 
+
+Meng de eerste vijf dagen 1 maatschepje in ca. 250 ml water en neem minimaal 30 minuten voor het ontbijt een slokje van meer dan vijf minuten.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Om klontervorming te verminderen, in de koelkast bewaren.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder · 30 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>ELYTE-L-POW</sku>
+    <title>Optimal Electrolyte Lemonade - 190.8 g powder</title>
+    <barcode/>
+    <price>45.00</price>
+    <cost>28.90</cost>
+    <available>false</available>
+    <quantity>0</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Diëten die voedingsmiddelen bevatten die goede bronnen van kalium en lage natrium zijn, kunnen het risico op hoge bloeddruk en beroerte verminderen.
+Kan helpen bij het ondersteunen van een gezonde hydratatie en vloeistofbalans*
+Kan helpen bij het ondersteunen van mitochondriale gezondheid*
+Kan helpen bij het ondersteunen van een gezonde spierfunctie*
+Kan helpen bij het ondersteunen van gezonde energieniveaus*&lt;/p&gt;
+&lt;p&gt;Optimal Electrolyte van Seeking Health biedt belangrijke voedingsstoffen in een gebruiksvriendelijke poedervorm met een aangename limonadesmaak om fysieke topprestaties te ondersteunen. Zonder kunstmatige smaak- of kleurstoffen biedt Optimal Electrolyte een gezond alternatief voor sportdranken met een hoog suikergehalte.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Niacine (als inositolhexanicotinaat) 25 mg 156%&lt;br&gt;Magnesium (als di-magnesiummalaat (Albion)) 125 mg 30%&lt;br&gt;Chloride (uit Himalyan roze zout) 233 mg 10%&lt;br&gt;Natrium (uit Himalyan roze zout) 150 mg 7%&lt;br&gt;Kalium (als kaliumbicarbonaat) 500 mg 11%&lt;br&gt;Hydratatie Blend (creatine (als creatine monohydraat / taurine / PeakATP® / adenosine 5&amp;#x27;-trifosfaat) 1.6 g ✝&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Appelzuur, natuurlijke aroma&amp;#x27;s, monniksvruchtextract.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Voeg 1 maatlepel toe aan 250 ml water of zoals door een therapeut voorgeschreven. Voor het beste resultaat een kleine slok nemen, vasthouden en dan doorslikken. Niet binnen 2 uur voor het slapengaan innemen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
@@ -1683,57 +1736,30 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 100 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>GI-PLUS-P-POW</sku>
-    <title>Gut Nutrients - 232 g powder</title>
+    <sku>OP-PC-SG</sku>
+    <title>Optimal PC - 90 softgels</title>
     <barcode/>
-    <price>76.50</price>
-    <cost>49.13</cost>
-    <available>false</available>
-    <quantity>0</quantity>
+    <price>52.88</price>
+    <cost>33.96</cost>
+    <available>true</available>
+    <quantity>5</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
-Krachtige kruid- en voedingsmengsel ondersteunt de darmgezondheid
-L-Glutamine ondersteunt de gezondheid van de darm voering en normale reparatie
-Ondersteunt gezonde spijsvertering en darmmotiliteit&lt;/p&gt;
-&lt;p&gt;Gut Nutrients biedt een krachtige mix van kruiden en voedingsstoffen die synergetisch een gezonde spijsvertering, maag-darm-barrière en de werking van het immuunsysteem ondersteunen. L-Glutamine is toegevoegd voor een betere ondersteuning van de darmwand.  Het poeder heeft een aangename natuurlijke perziksmaak en mengt gemakkelijk in water.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Zink (als zink L-carnosine) 21 mg 191%&lt;br&gt;Molybdeen (als molybdeenglycinaatchelaat Albion®️) 50 µg 111%&lt;br&gt;L-glutamine 1,5 g ✝&lt;br&gt;N-acetyl-D-glucosamine 1 g ✝&lt;br&gt;Citrusvezel (van grapefruit Citrus paradisi) (pectine van heel fruit) 1 g ✝&lt;br&gt;Gedeglycyrrhizineerd dropextract (Glycyrhiza glabra-wortel)(3% glycyrrhizninezuur) 500 mg ✝&lt;br&gt;Aloë vera 200:1 Waterig extract (Aloë barbadensis bladgel) 350 mg ✝&lt;br&gt;Kattenklauwextract (Uncaria tomentosa-schors) 350 mg ✝&lt;br&gt;Curcuminoïden (uit kurkuma-extract Curcuma longa wortelstok) 250 mg ✝&lt;br&gt;Gladde iep (Ulmus rubra schors) 250 mg ✝&lt;br&gt;Quercetine (als quercetinedihydraat uit Dimorphandra molis pod) 250 mg ✝&lt;br&gt;Methylsulfonylmethaan (MSM) 250 mg ✝&lt;br&gt;Brandnetel extract (Urtica dioica bladeren)(1% silica) 250 mg ✝&lt;br&gt;Heemst (Althaea officinalis wortel) 200 mg ✝&lt;br&gt;L-carnosine (uit zink L-carnosine) 76 mg ✝&lt;br&gt;Mariadistel extract (Silybum marianum zaden) (80% silymarine) 50 mg ✝&lt;br&gt;Glucoraphanine (uit extract van broccolizaad) (Brassica oleracea zaad TrueBroc®) 18 mg ✝&lt;br&gt;Superoxide Dismutase (SOD) (van Extramel® M meloenextract Cucumis melo pulp) 7 mg (100 IE) ✝&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Appelzuur, natuurlijke aroma&amp;#x27;s, biologisch extract van monniksvrucht.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Meng 2 maatschepjes in een waterfles van een liter en drink de hele dag door tussen de maaltijden (niet met voedsel) of zoals door een therapeut voorgeschreven. Niet gebruiken binnen drie uur voor het slapengaan. 
 
-Meng de eerste vijf dagen 1 maatschepje in ca. 250 ml water en neem minimaal 30 minuten voor het ontbijt een slokje van meer dan vijf minuten.&lt;/p&gt;
+Sojavrije formule
+Kan helpen bij het ondersteunen van de cognitieve gezondheid
+Kan helpen bij het ondersteunen van gezonde celmembranen
+Kan helpen bij het ondersteunen van gezonde lever- en spierweefsels&lt;/p&gt;
+&lt;p&gt;Optimal PC-softgels leveren 800 mg sojavrije fosfolipiden uit zonnebloemlecithine. Het grootste deel van de choline in uw lichaam wordt aangetroffen in fosfolipiden, de meest voorkomende is fosfatidylcholine (PC). Dit product biedt een handige manier om uw lichaam te voorzien van de essentiële voedingsstof choline uit fosfatidylcholine (PC). Elke portie bevat 800 mg fosfolipidencomplex.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Fosfolipiden complex 800 mg&lt;br&gt;- bevattende fosfatidylcholine / posphatidylethanolamine / fosfatidylinositol / kleine glycolipiden / zonnebloemolie&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Softgel (gelatine, glycerine, water), astaxanthine (van Haematococcus plucialis algen), MCT (middellange keten triglyceriden) olie.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Dagelijks 1 softgel met voedsel of zoals door een therapeut voorgeschreven.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
 Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
 De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Om klontervorming te verminderen, in de koelkast bewaren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder · 30 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>ELYTE-L-POW</sku>
-    <title>Optimal Electrolyte Lemonade - 190.8 g powder</title>
-    <barcode/>
-    <price>45.00</price>
-    <cost>28.90</cost>
-    <available>false</available>
-    <quantity>0</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Diëten die voedingsmiddelen bevatten die goede bronnen van kalium en lage natrium zijn, kunnen het risico op hoge bloeddruk en beroerte verminderen.
-Kan helpen bij het ondersteunen van een gezonde hydratatie en vloeistofbalans*
-Kan helpen bij het ondersteunen van mitochondriale gezondheid*
-Kan helpen bij het ondersteunen van een gezonde spierfunctie*
-Kan helpen bij het ondersteunen van gezonde energieniveaus*&lt;/p&gt;
-&lt;p&gt;Optimal Electrolyte van Seeking Health biedt belangrijke voedingsstoffen in een gebruiksvriendelijke poedervorm met een aangename limonadesmaak om fysieke topprestaties te ondersteunen. Zonder kunstmatige smaak- of kleurstoffen biedt Optimal Electrolyte een gezond alternatief voor sportdranken met een hoog suikergehalte.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Niacine (als inositolhexanicotinaat) 25 mg 156%&lt;br&gt;Magnesium (als di-magnesiummalaat (Albion)) 125 mg 30%&lt;br&gt;Chloride (uit Himalyan roze zout) 233 mg 10%&lt;br&gt;Natrium (uit Himalyan roze zout) 150 mg 7%&lt;br&gt;Kalium (als kaliumbicarbonaat) 500 mg 11%&lt;br&gt;Hydratatie Blend (creatine (als creatine monohydraat / taurine / PeakATP® / adenosine 5&amp;#x27;-trifosfaat) 1.6 g ✝&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Appelzuur, natuurlijke aroma&amp;#x27;s, monniksvruchtextract.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Voeg 1 maatlepel toe aan 250 ml water of zoals door een therapeut voorgeschreven. Voor het beste resultaat een kleine slok nemen, vasthouden en dan doorslikken. Niet binnen 2 uur voor het slapengaan innemen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur. Voor versheid, gebruik binnen 60 dagen na opening.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder · 30 porties per verpakking&lt;/p&gt;</description>
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Softgel · 90 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>OP-MAN-CAP</sku>
@@ -1803,6 +1829,33 @@ Acetyl-L-Carnitine, Alfa Liponzuur en PQQ: Ondersteunt een gezonde energieproduc
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
+    <sku>ELYTE-B-POW</sku>
+    <title>Optimal Electrolyte Berry - 192 g powder</title>
+    <barcode/>
+    <price>45.00</price>
+    <cost>28.90</cost>
+    <available>false</available>
+    <quantity>0</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Diëten die voedingsmiddelen bevatten die goede bronnen van kalium en lage natrium zijn, kunnen het risico op hoge bloeddruk en beroerte verminderen.
+Kan helpen bij het ondersteunen van een gezonde hydratatie en vloeistofbalans*
+Kan helpen bij het ondersteunen van mitochondriale gezondheid*
+Kan helpen bij het ondersteunen van een gezonde spierfunctie*
+Kan helpen bij het ondersteunen van gezonde energieniveaus*&lt;/p&gt;
+&lt;p&gt;Optimal Electrolyte van Seeking Health biedt belangrijke voedingsstoffen in een gebruiksvriendelijke poedervorm met een aangename bessensmaak om fysieke topprestaties te ondersteunen. Zonder kunstmatige smaak- of kleurstoffen biedt Optimal Electrolyte een gezond alternatief voor sportdranken met een hoog suikergehalte.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Niacine (als inositolhexanicotinaat) 25 mg 156%&lt;br&gt;Magnesium (als di-magnesiummalaat (Albion)) 125 mg 30%&lt;br&gt;Chloride (uit Himalyan roze zout) 233 mg 10%&lt;br&gt;Natrium (uit Himalyan roze zout) 150 mg 7%&lt;br&gt;Kalium (als kaliumbicarbonaat) 500 mg 11%&lt;br&gt;Hydratatie Blend (creatine (als creatine monohydraat / taurine / PeakATP® / adenosine 5&amp;#x27;-trifosfaat) 1.6 g ✝&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Appelzuur, natuurlijke aroma&amp;#x27;s, monniksvruchtextract, biologisch gemberpoeder (Zingiber officinale wortelstok).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Voeg 1 maatlepel toe aan 250 ml water of zoals door een therapeut voorgeschreven. Voor het beste resultaat een kleine slok nemen, vasthouden en dan doorslikken. Niet binnen 2 uur voor het slapengaan innemen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur. Voor versheid, gebruik binnen 60 dagen na opening.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder · 30 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
     <sku>VITA-C-PLUS-POW</sku>
     <title>Vitamin C Plus - 155.1 g powder</title>
     <barcode/>
@@ -1829,30 +1882,57 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder · 30 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>OP-PC-SG</sku>
-    <title>Optimal PC - 90 softgels</title>
+    <sku>GAL-NUT-CAP</sku>
+    <title>Bile Nutrients - 120 Capsules</title>
     <barcode/>
-    <price>52.88</price>
-    <cost>33.96</cost>
-    <available>true</available>
-    <quantity>5</quantity>
+    <price>47.25</price>
+    <cost>30.34</cost>
+    <available>false</available>
+    <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
+Ondersteunt de vetvertering
+Ondersteunt de galproductie
+Gezonde galblaas en leverfunctie&lt;/p&gt;
+&lt;p&gt;Seeking Health Gal Nutrients is een uitgebreide, gerichte formule die is ontworpen om uw galblaas- en galgezondheid te ondersteunen en te optimaliseren! Galblaasvoedingsstoffen is een combinatie van vijf belangrijke voedingsstoffen en negen gerichte kruiden die zijn ontworpen om uw galblaas en lever te ondersteunen bij een gezonde galvorming en -stroom.
 
-Sojavrije formule
-Kan helpen bij het ondersteunen van de cognitieve gezondheid
-Kan helpen bij het ondersteunen van gezonde celmembranen
-Kan helpen bij het ondersteunen van gezonde lever- en spierweefsels&lt;/p&gt;
-&lt;p&gt;Optimal PC-softgels leveren 800 mg sojavrije fosfolipiden uit zonnebloemlecithine. Het grootste deel van de choline in uw lichaam wordt aangetroffen in fosfolipiden, de meest voorkomende is fosfatidylcholine (PC). Dit product biedt een handige manier om uw lichaam te voorzien van de essentiële voedingsstof choline uit fosfatidylcholine (PC). Elke portie bevat 800 mg fosfolipidencomplex.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Fosfolipiden complex 800 mg&lt;br&gt;- bevattende fosfatidylcholine / posphatidylethanolamine / fosfatidylinositol / kleine glycolipiden / zonnebloemolie&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Softgel (gelatine, glycerine, water), astaxanthine (van Haematococcus plucialis algen), MCT (middellange keten triglyceriden) olie.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Dagelijks 1 softgel met voedsel of zoals door een therapeut voorgeschreven.&lt;/p&gt;
+Gal speelt een belangrijke rol bij de vertering en opname van voedingsvetten en in vet oplosbare vitamines, evenals bij de verwijdering van afvalstoffen, cholesterol en gifstoffen uit het lichaam. Een minder bekende functie van gal is het ondersteunen van een gezonde hoeveelheid bacteriën in de dunne darm, wat vooral belangrijk is voor mensen met SIBO (bacteriële overgroei in de dunne darm) of andere vormen van dysbiose (onevenwichtige darmbacteriën).
+
+Als u een gezonde galblaasfunctie wilt ondersteunen, is het belangrijk om zowel de galvorming als de galstroom te optimaliseren. Omdat de galblaas en de lever samenwerken om gal te produceren en af te geven, is het ook belangrijk om de gezondheid van de lever aan te pakken wanneer u werkt aan het optimaliseren van de galblaasfunctie, vetvertering en absorptie. Om deze reden hebben we ook leverondersteuning opgenomen in onze Gallblaas Nutrients-formule.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; De eerste drie dagen 2 capsules voor het avondeten. Daarna 4 capsules voor het avondeten of zoals door een therapeut voorgeschreven.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
 Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
 De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Softgel · 90 porties per verpakking&lt;/p&gt;</description>
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>HYA-B12-LOZ</sku>
+    <title>Hydroxo-Adeno B12 - 60 lozenges</title>
+    <barcode/>
+    <price>27.00</price>
+    <cost>17.34</cost>
+    <available>false</available>
+    <quantity>0</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Methylvrije vormen van vitamine B12
+Krachtige ondersteuning van energie en ontgifting
+Ondersteunt een gezond methylerings- en homocysteïnegehalte&lt;/p&gt;
+&lt;p&gt;Hydrox-Adeno B12 van Seeking Health levert 2.000 µg vitamine B12 als hydroxocobalamine en adenosylcobalamine in elke handige zuigtablet. Adenosylcobalamine, een van de &amp;quot;co-enzym&amp;quot; -vormen van vitamine B12, staat bekend als de mitochondriale vorm omdat het de meest voorkomende vorm is in cellulaire weefsels. Hoewel het zelf geen &amp;quot;co-enzym&amp;quot; -vorm is, wordt hydroxocobalamine gemakkelijk omgezet in een (methylcobalamine) en kan het ook het unieke voordeel hebben dat het helpt bij het ondersteunen van gezonde cellulaire ontgifting. Deze eigenschappen maken deze combinatie een geweldige optie voor mensen die op zoek zijn naar een niet-gemethyleerd alternatief voor de meer gebruikelijke cyanocobalaminevorm van B12. In tegenstelling tot cyanocobalamine, dat bestaat uit cobalamine (B12) gehecht aan een cyanidemolecuul, bevat geen van beide vormen van B12 die in Hydrox-Adeno B12 worden gebruikt, potentieel schadelijke verbindingen die aanvullende verwerking vereisen voor veilige verwijdering uit het lichaam.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Dagelijks 1 zuigtablet of zoals door een therapeut voorgeschreven. De zuigtablet kan in kleinere stukjes worden gebroken als een lagere dosering gewenst is. Niet gebruiken binnen 5 uur voor het slapengaan, omdat dit de slaap kan verstoren.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Lozenge · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>MULTI-ONE-MF-CAP</sku>
@@ -1886,84 +1966,166 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 45 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>GAL-NUT-CAP</sku>
-    <title>Bile Nutrients - 120 Capsules</title>
+    <sku>MAG-MAL-POW</sku>
+    <title>Magnesium Malate Powder - 250 g powder</title>
     <barcode/>
-    <price>47.25</price>
-    <cost>30.34</cost>
-    <available>false</available>
-    <quantity>0</quantity>
+    <price>25.88</price>
+    <cost>16.62</cost>
+    <available>true</available>
+    <quantity>12</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
-Ondersteunt de vetvertering
-Ondersteunt de galproductie
-Gezonde galblaas en leverfunctie&lt;/p&gt;
-&lt;p&gt;Seeking Health Gal Nutrients is een uitgebreide, gerichte formule die is ontworpen om uw galblaas- en galgezondheid te ondersteunen en te optimaliseren! Galblaasvoedingsstoffen is een combinatie van vijf belangrijke voedingsstoffen en negen gerichte kruiden die zijn ontworpen om uw galblaas en lever te ondersteunen bij een gezonde galvorming en -stroom.
 
-Gal speelt een belangrijke rol bij de vertering en opname van voedingsvetten en in vet oplosbare vitamines, evenals bij de verwijdering van afvalstoffen, cholesterol en gifstoffen uit het lichaam. Een minder bekende functie van gal is het ondersteunen van een gezonde hoeveelheid bacteriën in de dunne darm, wat vooral belangrijk is voor mensen met SIBO (bacteriële overgroei in de dunne darm) of andere vormen van dysbiose (onevenwichtige darmbacteriën).
+Kan helpen bij het ondersteunen van een gezond zenuwstelsel
+Kan helpen bij het ondersteunen van een gezonde energieproductie
+Kan helpen bij het ondersteunen van spierontspanning
+Kan helpen bij het ondersteunen van gezonde metabolische functies&lt;/p&gt;
+&lt;p&gt;Magnesium Malaat Poeder van Seeking Health levert 500 mg magnesium (als dimagnesiummalaat) per portie. Magnesium is een overvloedig mineraal dat van nature in het lichaam aanwezig is en dat fungeert als cofactor in honderden enzymatische processen en systemen. Het helpt bij het reguleren van biochemische reacties in het lichaam, waaronder eiwitsynthese, spier- en zenuwfunctie en een gezonde bloeddruk. Het kan helpen bij het ondersteunen van een gezonde spierontspanning door de instroom van calcium en de samentrekking van gladde spieren te remmen. Magnesium is belangrijk voor energieproductie, oxidatieve fosforylering en glycolyse. Het kan bijdragen aan de ontwikkeling en het behoud van een gezonde botstructuur en is nodig voor de synthese van DNA, RNA en de antioxidant glutathion.
 
-Als u een gezonde galblaasfunctie wilt ondersteunen, is het belangrijk om zowel de galvorming als de galstroom te optimaliseren. Omdat de galblaas en de lever samenwerken om gal te produceren en af te geven, is het ook belangrijk om de gezondheid van de lever aan te pakken wanneer u werkt aan het optimaliseren van de galblaasfunctie, vetvertering en absorptie. Om deze reden hebben we ook leverondersteuning opgenomen in onze Gallblaas Nutrients-formule.&lt;/p&gt;
+Appelzuur komt van nature voor in fruit en wordt ook vaak toegevoegd aan voedingsproducten om een zure of zure smaak te produceren. Het is ook een belangrijk tussenproduct in de citroenzuurcyclus, een belangrijke biochemische reeks van reacties voor energieopwekking. De combinatie van magnesium en appelzuur kan bijzonder nuttig zijn voor een gezonde energieproductie in de cellen.
+
+Overweeg voor een gechelateerd magnesiumpoeder ons Magnesium Glycinate Poeder. Voor een magnesiummalaatsupplement in heerlijke, gebruiksvriendelijke kauwvorm, overweeg dan onze Active Magnesium.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; De eerste drie dagen 2 capsules voor het avondeten. Daarna 4 capsules voor het avondeten of zoals door een therapeut voorgeschreven.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Magnesium (als DiMagnesium Malaat § ) 500 mg (119% RI*)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Geen&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Mix dagelijks 1 maatschep in gefilterd water of een drankje naar keuze of zoals door een therapeut voorgeschreven.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
 Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
 De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder · 100 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>ELYTE-B-POW</sku>
-    <title>Optimal Electrolyte Berry - 192 g powder</title>
+    <sku>FOL-ACD-LOZ</sku>
+    <title>Folinic Acid - 60 lozenges</title>
     <barcode/>
-    <price>45.00</price>
-    <cost>28.90</cost>
+    <price>22.50</price>
+    <cost>14.45</cost>
     <available>false</available>
     <quantity>0</quantity>
     <description>&lt;p&gt;Belangrijkste voordelen en acties*
 
-Diëten die voedingsmiddelen bevatten die goede bronnen van kalium en lage natrium zijn, kunnen het risico op hoge bloeddruk en beroerte verminderen.
-Kan helpen bij het ondersteunen van een gezonde hydratatie en vloeistofbalans*
-Kan helpen bij het ondersteunen van mitochondriale gezondheid*
-Kan helpen bij het ondersteunen van een gezonde spierfunctie*
-Kan helpen bij het ondersteunen van gezonde energieniveaus*&lt;/p&gt;
-&lt;p&gt;Optimal Electrolyte van Seeking Health biedt belangrijke voedingsstoffen in een gebruiksvriendelijke poedervorm met een aangename bessensmaak om fysieke topprestaties te ondersteunen. Zonder kunstmatige smaak- of kleurstoffen biedt Optimal Electrolyte een gezond alternatief voor sportdranken met een hoog suikergehalte.&lt;/p&gt;
+Methylvrij foliumzuur in een smakelijke, goed gedigereerde zuigtabel
+Ondersteunt gezonde methylering en homocysteïne -niveaus
+Bevordert gezonde cognitie en stemming&lt;/p&gt;
+&lt;p&gt;Folinic Acid zuigtabletten van Seeking Health leveren 1360 µg DFE (800 µg) niet-gemethyleerd foliumzuur dat gemakkelijk wordt omgezet in methylfolaat, de overheersende vorm van foliumzuur die in het lichaam circuleert. Het kan voor personen die gevoelig zijn voor gemethyleerde voedingsstoffen gemakkelijker te verdragen zijn dan L-methylfolaat. Foliumzuur is essentieel voor celdeling, groei en de vorming van nieuwe rode bloedcellen. Folinezuur kan gemakkelijk worden omgezet in een van de andere actieve vormen van foliumzuur als dat nodig is in het lichaam.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Niacine (als inositolhexanicotinaat) 25 mg 156%&lt;br&gt;Magnesium (als di-magnesiummalaat (Albion)) 125 mg 30%&lt;br&gt;Chloride (uit Himalyan roze zout) 233 mg 10%&lt;br&gt;Natrium (uit Himalyan roze zout) 150 mg 7%&lt;br&gt;Kalium (als kaliumbicarbonaat) 500 mg 11%&lt;br&gt;Hydratatie Blend (creatine (als creatine monohydraat / taurine / PeakATP® / adenosine 5&amp;#x27;-trifosfaat) 1.6 g ✝&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Appelzuur, natuurlijke aroma&amp;#x27;s, monniksvruchtextract, biologisch gemberpoeder (Zingiber officinale wortelstok).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Voeg 1 maatlepel toe aan 250 ml water of zoals door een therapeut voorgeschreven. Voor het beste resultaat een kleine slok nemen, vasthouden en dan doorslikken. Niet binnen 2 uur voor het slapengaan innemen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur. Voor versheid, gebruik binnen 60 dagen na opening.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder · 30 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>HYA-B12-LOZ</sku>
-    <title>Hydroxo-Adeno B12 - 60 lozenges</title>
-    <barcode/>
-    <price>27.00</price>
-    <cost>17.34</cost>
-    <available>false</available>
-    <quantity>0</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Methylvrije vormen van vitamine B12
-Krachtige ondersteuning van energie en ontgifting
-Ondersteunt een gezond methylerings- en homocysteïnegehalte&lt;/p&gt;
-&lt;p&gt;Hydrox-Adeno B12 van Seeking Health levert 2.000 µg vitamine B12 als hydroxocobalamine en adenosylcobalamine in elke handige zuigtablet. Adenosylcobalamine, een van de &amp;quot;co-enzym&amp;quot; -vormen van vitamine B12, staat bekend als de mitochondriale vorm omdat het de meest voorkomende vorm is in cellulaire weefsels. Hoewel het zelf geen &amp;quot;co-enzym&amp;quot; -vorm is, wordt hydroxocobalamine gemakkelijk omgezet in een (methylcobalamine) en kan het ook het unieke voordeel hebben dat het helpt bij het ondersteunen van gezonde cellulaire ontgifting. Deze eigenschappen maken deze combinatie een geweldige optie voor mensen die op zoek zijn naar een niet-gemethyleerd alternatief voor de meer gebruikelijke cyanocobalaminevorm van B12. In tegenstelling tot cyanocobalamine, dat bestaat uit cobalamine (B12) gehecht aan een cyanidemolecuul, bevat geen van beide vormen van B12 die in Hydrox-Adeno B12 worden gebruikt, potentieel schadelijke verbindingen die aanvullende verwerking vereisen voor veilige verwijdering uit het lichaam.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;-&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; -&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Dagelijks 1 zuigtablet of zoals door een therapeut voorgeschreven. De zuigtablet kan in kleinere stukjes worden gebroken als een lagere dosering gewenst is. Niet gebruiken binnen 5 uur voor het slapengaan, omdat dit de slaap kan verstoren.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Foliumzuur (als folinezuur calciumzout) 1360 µg DFE (800 µg) 340%&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Xylitol, ascorbylpalmitaat, natuurlijke aroma&amp;#x27;s, silica.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Gedurende de eerste week, neem 1/2 zuigtablet via de mond, laat langzaam oplossen en slik dan door. Als u meer ondersteuning nodig heeft, verhoog dan tot 1 hele zuigtablet of zoals door een therapeut voorgeschreven. Niet binnen 5 uur voor het slapengaan innemen, omdat dit de slaap kan verstoren.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
 Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
 De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Lozenge · 60 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>RIBO-FLAV-CAP</sku>
+    <title>Riboflavin - 60 Capsules</title>
+    <barcode/>
+    <price>28.12</price>
+    <cost>18.06</cost>
+    <available>true</available>
+    <quantity>16</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Kan helpen bij het ondersteunen van een gezonde groei en ontwikkeling
+Kan helpen bij het ondersteunen van een gezonde energieproductie
+Kan helpen bij het ondersteunen van een gezond vetmetabolisme
+Kan helpen bij het ondersteunen van een gezond tryptofaanmetabolisme&lt;/p&gt;
+&lt;p&gt;Riboflavine van Seeking Health levert 400 mg riboflavine, ook bekend als vitamine B2, per vegetarische capsule. Riboflavine is belangrijk voor een gezonde groei en ontwikkeling, en voor de normale productie van rode bloedcellen. Het helpt ook bij het vrijmaken van energie uit koolhydraten. Riboflavine is een wateroplosbare B-vitamine die dagelijks door voedingsbronnen moet worden aangevuld om voldoende niveaus te behouden voor normale werking en gezondheid. Co-enzymvormen van riboflavine zijn nodig voor de omzetting van tryptofaan naar niacine en van B6 naar zijn co-enzymvorm (P-5-P). Riboflavine kan helpen bij het ondersteunen van een gezonde mitochondriale functie en kan helpen om een gezonde homocysteïnespiegel te behouden. Riboflavine is te vinden in voedingsmiddelen zoals melk, vlees, eieren, noten, verrijkt meel en groene groenten. Hoewel tekort niet gebruikelijk is in de Verenigde Staten, kan het voor bepaalde mensen noodzakelijk zijn om supplementen te gebruiken om voldoende dagelijkse inname van deze belangrijke voedingsstof te krijgen.*&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Riboflavine (als riboflavine en riboflavine-5&amp;#x27;-fosfaatnatrium) 400 mg (30,769% RI*)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Vegetarische capsule (hypromellose en water), ascorbylpalmitaat en silica&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 capsule per dag of zoals voorgeschreven door uw zorgverlener.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Kinderen en zwangere vrouwen of vrouwen die borstvoeding geven, dienen voor gebruik hun arts te raadplegen. Niet gebruiken als de verzegeling beschadigd is. Raadpleeg voor gebruik een arts als u medische aandoeningen heeft of als u medicijnen gebruikt (met name antibiotica, sulfabevattende medicijnen en medicijnen tegen malaria).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op een koele, droge plaats buiten het bereik van kinderen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>OP-MULTI-TAB</sku>
+    <title>Multivitamin One Chewable - 30 tablets</title>
+    <barcode/>
+    <price>41.63</price>
+    <cost>26.73</cost>
+    <available>false</available>
+    <quantity>0</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Geweldig smakende, gemakkelijk te gebruiken kauwbaar formaat
+Met actieve B-vitamines, waaronder B12 en L-5-MTHF om gezonde methyleringsprocessen te ondersteunen
+Kan helpen bij het ondersteunen van de immuungezondheid
+Kan helpen bij het ondersteunen van een gezonde energieproductie&lt;/p&gt;
+&lt;p&gt;Optimal Multivitamin biedt superieure en goed opneembare vormen van veel van uw dagelijkse benodigdheden in twee heerlijke kauwtabletten per dag.
+
+Optimal Multivitamin Chewable is ontworpen door genetica-expert Dr. Ben Lynch met biologische beschikbaarheid in het achterhoofd. Goed opneembare vitamines zijn inbegrepen voor een optimaal gebruik. Mineralen en sporenelementen worden geleverd in vormen zoals aminozuurchelaten en citraten die doorgaans goed worden verdragen en comfortabel worden verteerd.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegetarian&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Vitamine A (als bètacaroteen en retinylpalmitaat) 1500 µg RAE 167%&lt;br&gt;Vitamine C (als ascorbinezuur) 350 mg 389%&lt;br&gt;Vitamine D3 (cholecalciferol) 25 µg (1000 IE) 125%&lt;br&gt;Vitamine E (als d-alfa-tocoferyzuursuccinaat) 67 mg 447%&lt;br&gt;Thiamine (als thiaminemononitraat) 4 mg 333%&lt;br&gt;Riboflavine (als riboflavine en riboflavine 5&amp;#x27;-fosfaatnatrium) 4 mg 308%&lt;br&gt;Niacine (als niacinamide) 25 mg NE 156%&lt;br&gt;Vitamine B6 (als pyridoxinehydrochloride en pyridoxal 5&amp;#x27;-fosfaat) 5 mg 294%&lt;br&gt;Foliumzuur (als Quatrefolic® (6S)-5-methyltetrahydrofolaat&lt;br&gt;Glucosaminezout en calciumfolinaat) 680 µg DFE (400 µg) 170%&lt;br&gt;Vitamine B12 (als MECOBALACTIVE® methylcobalamine en adenosylcobalamine) 20 µg 833%&lt;br&gt;Biotine 500 µg 1667%&lt;br&gt;Pantotheenzuur (als D-calciumpantothenaat) 25 mg 500%&lt;br&gt;Choline (als cholinebitartraat) 5 mg 1%&lt;br&gt;Calcium (als Albion® calciumcitraatmalaat) 100 mg 8%&lt;br&gt;IJzer (als Ferrochel® ijzerbisglycinaatchelaat) 5 mg 28%&lt;br&gt;Jodium (als kaliumjodide) 150 µg 100%&lt;br&gt;Magnesium (als magnesiumcitraat) 100 mg 24%&lt;br&gt;Zink (als Albion® zinkarginaatchelaat) 5 mg 45%&lt;br&gt;Selenium (als SelenoExcell® gist met een hoog seleniumgehalte) 70 µg 127%&lt;br&gt;Koper (als kopergluconaat) 0,5 mg 56%&lt;br&gt;Mangaan (als Albion® mangaanbisglycinaatchelaat) 2 mg 87%&lt;br&gt;Chroom (als Albion® chroomnicotinaat glycinaat chelaat) 120 µg 343%&lt;br&gt;Molybdeen (als Albion® molybdeen glycinaatchelaat) 75 µg 167%&lt;br&gt;Gemengde tocoferolen 9 mg ✝&lt;br&gt;Luteïne (uit goudsbloemextract (Tagetes erecta bloem)) 5 mg ✝&lt;br&gt;Zeaxanthine (uit goudsbloemextract (Tagetes erecta bloem)) 2,5 mg ✝&lt;br&gt;Boor (als Albion® bororganische glycine) 1 mg ✝&lt;br&gt;Vitamine K2 (als menachinon-7) 80 µg ✝&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Xylitol, microkristallijne cellulose, stearinezuur, natuurlijke aroma&amp;#x27;s, biologisch monniksvruchtextract, appelzuur, silica, magnesiumstearaat, zoethoutwortelpoeder.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Dagelijks 1-2 kauwtabletten bij een maaltijd of zoals door een therapeut voorgeschreven. Niet binnen vijf uur voor het slapengaan innemen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Chewable · 30 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>VITA-C-LIPO</sku>
+    <title>Liposomal Vitamin C - 150 mL liposomal</title>
+    <barcode/>
+    <price>42.75</price>
+    <cost>27.45</cost>
+    <available>false</available>
+    <quantity>0</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Sojavrij liposomaal formaat kan helpen bij het ondersteunen van een optimale opname van voedingsstoffen
+Hoge dosis antioxidant vitamine C
+Kan helpen bij het ondersteunen van een gezond immuunsysteem
+Kan helpen bij het ondersteunen van gezonde ogen en huid&lt;/p&gt;
+&lt;p&gt;Optimal Liposomale Vitamine C van Seeking Health levert 1.000 mg vitamine C (als natriumascorbaat en ascorbinezuur) in een heerlijk smakende liposomale vloeibare vorm. Vitamine C heeft het lichaam nodig om het immuunsysteem, het bindweefsel en de huid te ondersteunen en om glutathion te recyclen. In het lichaam kan vitamine C als antioxidant helpen cellen te beschermen tegen schade veroorzaakt door vrije radicalen. Blootstelling aan vrije radicalen in het milieu komt elke dag voor, door sigarettenrook, luchtvervuiling en ultraviolet licht van de zon. Vrije radicalen worden ook geproduceerd als bijproducten van normale stofwisselingsprocessen. Het lichaam heeft ook vitamine C nodig om collageen aan te maken, een eiwit dat nodig is voor een gezonde huid en normale wondgenezingsprocessen.* 
+
+Optimal Liposomale Vitamine C maakt gebruik van een unieke liposomale toedieningsmethode om een optimale opname van onze krachtige vitamine C te ondersteunen. Een liposoom is een klein fosfolipidenblaasje dat de lichaamseigen celstructuur nabootst. Liposomen kunnen beter worden opgenomen door celmembranen op een manier die niet mogelijk is voor gewone wateroplosbare of vetoplosbare voedingsstoffen. Onze liposomen zijn samengesteld uit niet-gehydrogeneerde fosfolipiden, afkomstig van GMO-vrije zonnebloemolie. Dit is een sojavrij product.* 
+
+Probeer ook ons Optimal Vitamin C Powder - een heerlijk smakende gebufferde vitamine C plus bioflavonoïden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Calorieën 10
+&lt;br&gt;Totaal koolhydraten 2 g (&amp;lt;1% RI*)
+&lt;br&gt;Vitamine C (als natriumascorbaat, ascorbinezuur) 1.000 mg
+&lt;br&gt;Natrium (als natriumascorbaat) 90 mg
+&lt;br&gt;Fosfatidylcholine en fosfatidylethanolamine complex (uit niet-GMO zonnebloemolie) 400 mg&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Gezuiverd water, biologische glycerine, natuurlijke aroma&amp;#x27;s, xanthaangom, Arabische gom en kaliumsorbaat (0,1%, om bederf tegen te gaan). Natuurlijke smaken zijn een mix van ananas en sinaasappel&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Voor elk gebruik lichtjes schudden. Op een lege maag of tussen de maaltijden door 1 theelepel (5 ml) via de mond innemen. Kan ook mengen in water of sap. Gebruik zoals voorgeschreven door uw zorgverlener. Niet binnen 3 uur voor het slapengaan innemen, omdat dit de slaap kan verstoren.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Kinderen en zwangere vrouwen of vrouwen die borstvoeding geven, dienen voor gebruik hun arts te raadplegen. Bedoeld voor gebruik door volwassenen en kinderen vanaf 4 jaar. Raadpleeg een beroepsbeoefenaar in de gezondheidszorg om de juiste dosis en geschiktheid voor kinderen te bepalen.
+Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Soja, Gluten, GGO, Kunstmatige Kleurstoffen, Kunstmatige Smaakstoffen&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaren op een koele, droge plaats, uit de buurt van direct zonlicht en buiten het bereik van kinderen. Voor maximale potentie, na opening; Koel en gebruik binnen 40 dagen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Liposomal&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>IRON-TAB</sku>
+    <title>Iron - 60 chewables</title>
+    <barcode/>
+    <price>22.50</price>
+    <cost>14.45</cost>
+    <available>true</available>
+    <quantity>11</quantity>
+    <description>&lt;p&gt;Een zachte, goed verdragen vorm van ijzer kan helpen bij het ondersteunen van een gezond ijzergehalte wanneer suppletie nodig is
+Vitamine C kan helpen bij het ondersteunen van een gezond ijzergebruik
+Kan helpen bij het ondersteunen van gezonde bloedcellen
+Kan helpen bij het ondersteunen van een gezonde spierfunctie en metabolisme&lt;/p&gt;
+&lt;p&gt;Iron Chewable by Seeking Health levert goed verdraagzaam, goed opgenomen ijzer als ferricglycinaat, samen met vitamine C ter ondersteuning van optimale ijzeropname. IJzer is een mineraal dat het lichaam nodig heeft voor een gezonde groei en ontwikkeling. Het lichaam gebruikt ijzer om hemoglobine te maken, een eiwit in rode bloedcellen dat zuurstof van de longen naar alle delen van het lichaam transporteert, en myoglobine, een eiwit dat zuurstof aan spieren levert. Ijzer is ook belangrijk voor de normale synthese van bepaalde hormonen en het behouden van gezonde bindweefsels.* 
+
+Ijzer heeft bepaalde ondersteunende voedingsstoffen nodig, zoals vitamine C, voor efficiënte opname en gebruik in het lichaam. Lage niveaus van deze voedingsstoffen kunnen het moeilijk maken om het ijzergehalte te verhogen, zelfs met supplement. Vitamine C combineert met ijzer tijdens de spijsvertering tot een verbinding die gemakkelijker door het lichaam wordt opgenomen en helpt het effect van bepaalde voedingsverbindingen die de ijzeropname belemmeren te minimaliseren, zoals calcium, fosfaat, tannines (in thee, koffie en chocolade) en fytaten (in granen en noten).*&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Vitamine C (ascorbinezuur) 25 mg
+&lt;br&gt;IJzer (als ijzerglycinaat) (Albion*) 10 mg&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Xylitol, Ascorbylpalmitaat, Natuurlijke kersensmaak, Kiezelzuur&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Kauw 1 tablet per dag &amp;#x27;s ochtends bij het ontbijt&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Kinderen en zwangere vrouwen of vrouwen die borstvoeding geven, dienen voor gebruik hun arts te raadplegen&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op een koele, droge plaats buiten het bereik van kinderen&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Chewable&lt;/p&gt;</description>
   </product>
   <product>
     <sku>GI-CAP</sku>
@@ -2000,145 +2162,6 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>VITA-C-LIPO</sku>
-    <title>Liposomal Vitamin C - 150 mL liposomal</title>
-    <barcode/>
-    <price>42.75</price>
-    <cost>27.45</cost>
-    <available>false</available>
-    <quantity>0</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Sojavrij liposomaal formaat kan helpen bij het ondersteunen van een optimale opname van voedingsstoffen
-Hoge dosis antioxidant vitamine C
-Kan helpen bij het ondersteunen van een gezond immuunsysteem
-Kan helpen bij het ondersteunen van gezonde ogen en huid&lt;/p&gt;
-&lt;p&gt;Optimal Liposomale Vitamine C van Seeking Health levert 1.000 mg vitamine C (als natriumascorbaat en ascorbinezuur) in een heerlijk smakende liposomale vloeibare vorm. Vitamine C heeft het lichaam nodig om het immuunsysteem, het bindweefsel en de huid te ondersteunen en om glutathion te recyclen. In het lichaam kan vitamine C als antioxidant helpen cellen te beschermen tegen schade veroorzaakt door vrije radicalen. Blootstelling aan vrije radicalen in het milieu komt elke dag voor, door sigarettenrook, luchtvervuiling en ultraviolet licht van de zon. Vrije radicalen worden ook geproduceerd als bijproducten van normale stofwisselingsprocessen. Het lichaam heeft ook vitamine C nodig om collageen aan te maken, een eiwit dat nodig is voor een gezonde huid en normale wondgenezingsprocessen.* 
-
-Optimal Liposomale Vitamine C maakt gebruik van een unieke liposomale toedieningsmethode om een optimale opname van onze krachtige vitamine C te ondersteunen. Een liposoom is een klein fosfolipidenblaasje dat de lichaamseigen celstructuur nabootst. Liposomen kunnen beter worden opgenomen door celmembranen op een manier die niet mogelijk is voor gewone wateroplosbare of vetoplosbare voedingsstoffen. Onze liposomen zijn samengesteld uit niet-gehydrogeneerde fosfolipiden, afkomstig van GMO-vrije zonnebloemolie. Dit is een sojavrij product.* 
-
-Probeer ook ons Optimal Vitamin C Powder - een heerlijk smakende gebufferde vitamine C plus bioflavonoïden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Calorieën 10
-&lt;br&gt;Totaal koolhydraten 2 g (&amp;lt;1% RI*)
-&lt;br&gt;Vitamine C (als natriumascorbaat, ascorbinezuur) 1.000 mg
-&lt;br&gt;Natrium (als natriumascorbaat) 90 mg
-&lt;br&gt;Fosfatidylcholine en fosfatidylethanolamine complex (uit niet-GMO zonnebloemolie) 400 mg&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Gezuiverd water, biologische glycerine, natuurlijke aroma&amp;#x27;s, xanthaangom, Arabische gom en kaliumsorbaat (0,1%, om bederf tegen te gaan). Natuurlijke smaken zijn een mix van ananas en sinaasappel&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Voor elk gebruik lichtjes schudden. Op een lege maag of tussen de maaltijden door 1 theelepel (5 ml) via de mond innemen. Kan ook mengen in water of sap. Gebruik zoals voorgeschreven door uw zorgverlener. Niet binnen 3 uur voor het slapengaan innemen, omdat dit de slaap kan verstoren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Kinderen en zwangere vrouwen of vrouwen die borstvoeding geven, dienen voor gebruik hun arts te raadplegen. Bedoeld voor gebruik door volwassenen en kinderen vanaf 4 jaar. Raadpleeg een beroepsbeoefenaar in de gezondheidszorg om de juiste dosis en geschiktheid voor kinderen te bepalen.
-Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Soja, Gluten, GGO, Kunstmatige Kleurstoffen, Kunstmatige Smaakstoffen&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaren op een koele, droge plaats, uit de buurt van direct zonlicht en buiten het bereik van kinderen. Voor maximale potentie, na opening; Koel en gebruik binnen 40 dagen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Liposomal&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>FOL-ACD-LOZ</sku>
-    <title>Folinic Acid - 60 lozenges</title>
-    <barcode/>
-    <price>22.50</price>
-    <cost>14.45</cost>
-    <available>false</available>
-    <quantity>0</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Methylvrij foliumzuur in een smakelijke, goed gedigereerde zuigtabel
-Ondersteunt gezonde methylering en homocysteïne -niveaus
-Bevordert gezonde cognitie en stemming&lt;/p&gt;
-&lt;p&gt;Folinic Acid zuigtabletten van Seeking Health leveren 1360 µg DFE (800 µg) niet-gemethyleerd foliumzuur dat gemakkelijk wordt omgezet in methylfolaat, de overheersende vorm van foliumzuur die in het lichaam circuleert. Het kan voor personen die gevoelig zijn voor gemethyleerde voedingsstoffen gemakkelijker te verdragen zijn dan L-methylfolaat. Foliumzuur is essentieel voor celdeling, groei en de vorming van nieuwe rode bloedcellen. Folinezuur kan gemakkelijk worden omgezet in een van de andere actieve vormen van foliumzuur als dat nodig is in het lichaam.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Foliumzuur (als folinezuur calciumzout) 1360 µg DFE (800 µg) 340%&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Xylitol, ascorbylpalmitaat, natuurlijke aroma&amp;#x27;s, silica.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Gedurende de eerste week, neem 1/2 zuigtablet via de mond, laat langzaam oplossen en slik dan door. Als u meer ondersteuning nodig heeft, verhoog dan tot 1 hele zuigtablet of zoals door een therapeut voorgeschreven. Niet binnen 5 uur voor het slapengaan innemen, omdat dit de slaap kan verstoren.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Lozenge · 60 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>OP-MULTI-TAB</sku>
-    <title>Multivitamin One Chewable - 30 tablets</title>
-    <barcode/>
-    <price>41.63</price>
-    <cost>26.73</cost>
-    <available>false</available>
-    <quantity>0</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Geweldig smakende, gemakkelijk te gebruiken kauwbaar formaat
-Met actieve B-vitamines, waaronder B12 en L-5-MTHF om gezonde methyleringsprocessen te ondersteunen
-Kan helpen bij het ondersteunen van de immuungezondheid
-Kan helpen bij het ondersteunen van een gezonde energieproductie&lt;/p&gt;
-&lt;p&gt;Optimal Multivitamin biedt superieure en goed opneembare vormen van veel van uw dagelijkse benodigdheden in twee heerlijke kauwtabletten per dag.
-
-Optimal Multivitamin Chewable is ontworpen door genetica-expert Dr. Ben Lynch met biologische beschikbaarheid in het achterhoofd. Goed opneembare vitamines zijn inbegrepen voor een optimaal gebruik. Mineralen en sporenelementen worden geleverd in vormen zoals aminozuurchelaten en citraten die doorgaans goed worden verdragen en comfortabel worden verteerd.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegetarian&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Vitamine A (als bètacaroteen en retinylpalmitaat) 1500 µg RAE 167%&lt;br&gt;Vitamine C (als ascorbinezuur) 350 mg 389%&lt;br&gt;Vitamine D3 (cholecalciferol) 25 µg (1000 IE) 125%&lt;br&gt;Vitamine E (als d-alfa-tocoferyzuursuccinaat) 67 mg 447%&lt;br&gt;Thiamine (als thiaminemononitraat) 4 mg 333%&lt;br&gt;Riboflavine (als riboflavine en riboflavine 5&amp;#x27;-fosfaatnatrium) 4 mg 308%&lt;br&gt;Niacine (als niacinamide) 25 mg NE 156%&lt;br&gt;Vitamine B6 (als pyridoxinehydrochloride en pyridoxal 5&amp;#x27;-fosfaat) 5 mg 294%&lt;br&gt;Foliumzuur (als Quatrefolic® (6S)-5-methyltetrahydrofolaat&lt;br&gt;Glucosaminezout en calciumfolinaat) 680 µg DFE (400 µg) 170%&lt;br&gt;Vitamine B12 (als MECOBALACTIVE® methylcobalamine en adenosylcobalamine) 20 µg 833%&lt;br&gt;Biotine 500 µg 1667%&lt;br&gt;Pantotheenzuur (als D-calciumpantothenaat) 25 mg 500%&lt;br&gt;Choline (als cholinebitartraat) 5 mg 1%&lt;br&gt;Calcium (als Albion® calciumcitraatmalaat) 100 mg 8%&lt;br&gt;IJzer (als Ferrochel® ijzerbisglycinaatchelaat) 5 mg 28%&lt;br&gt;Jodium (als kaliumjodide) 150 µg 100%&lt;br&gt;Magnesium (als magnesiumcitraat) 100 mg 24%&lt;br&gt;Zink (als Albion® zinkarginaatchelaat) 5 mg 45%&lt;br&gt;Selenium (als SelenoExcell® gist met een hoog seleniumgehalte) 70 µg 127%&lt;br&gt;Koper (als kopergluconaat) 0,5 mg 56%&lt;br&gt;Mangaan (als Albion® mangaanbisglycinaatchelaat) 2 mg 87%&lt;br&gt;Chroom (als Albion® chroomnicotinaat glycinaat chelaat) 120 µg 343%&lt;br&gt;Molybdeen (als Albion® molybdeen glycinaatchelaat) 75 µg 167%&lt;br&gt;Gemengde tocoferolen 9 mg ✝&lt;br&gt;Luteïne (uit goudsbloemextract (Tagetes erecta bloem)) 5 mg ✝&lt;br&gt;Zeaxanthine (uit goudsbloemextract (Tagetes erecta bloem)) 2,5 mg ✝&lt;br&gt;Boor (als Albion® bororganische glycine) 1 mg ✝&lt;br&gt;Vitamine K2 (als menachinon-7) 80 µg ✝&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Xylitol, microkristallijne cellulose, stearinezuur, natuurlijke aroma&amp;#x27;s, biologisch monniksvruchtextract, appelzuur, silica, magnesiumstearaat, zoethoutwortelpoeder.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Dagelijks 1-2 kauwtabletten bij een maaltijd of zoals door een therapeut voorgeschreven. Niet binnen vijf uur voor het slapengaan innemen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Chewable · 30 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>MAG-MAL-POW</sku>
-    <title>Magnesium Malate Powder - 250 g powder</title>
-    <barcode/>
-    <price>25.88</price>
-    <cost>16.62</cost>
-    <available>true</available>
-    <quantity>12</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Kan helpen bij het ondersteunen van een gezond zenuwstelsel
-Kan helpen bij het ondersteunen van een gezonde energieproductie
-Kan helpen bij het ondersteunen van spierontspanning
-Kan helpen bij het ondersteunen van gezonde metabolische functies&lt;/p&gt;
-&lt;p&gt;Magnesium Malaat Poeder van Seeking Health levert 500 mg magnesium (als dimagnesiummalaat) per portie. Magnesium is een overvloedig mineraal dat van nature in het lichaam aanwezig is en dat fungeert als cofactor in honderden enzymatische processen en systemen. Het helpt bij het reguleren van biochemische reacties in het lichaam, waaronder eiwitsynthese, spier- en zenuwfunctie en een gezonde bloeddruk. Het kan helpen bij het ondersteunen van een gezonde spierontspanning door de instroom van calcium en de samentrekking van gladde spieren te remmen. Magnesium is belangrijk voor energieproductie, oxidatieve fosforylering en glycolyse. Het kan bijdragen aan de ontwikkeling en het behoud van een gezonde botstructuur en is nodig voor de synthese van DNA, RNA en de antioxidant glutathion.
-
-Appelzuur komt van nature voor in fruit en wordt ook vaak toegevoegd aan voedingsproducten om een zure of zure smaak te produceren. Het is ook een belangrijk tussenproduct in de citroenzuurcyclus, een belangrijke biochemische reeks van reacties voor energieopwekking. De combinatie van magnesium en appelzuur kan bijzonder nuttig zijn voor een gezonde energieproductie in de cellen.
-
-Overweeg voor een gechelateerd magnesiumpoeder ons Magnesium Glycinate Poeder. Voor een magnesiummalaatsupplement in heerlijke, gebruiksvriendelijke kauwvorm, overweeg dan onze Active Magnesium.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Magnesium (als DiMagnesium Malaat § ) 500 mg (119% RI*)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Geen&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Mix dagelijks 1 maatschep in gefilterd water of een drankje naar keuze of zoals door een therapeut voorgeschreven.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder · 100 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>IRON-TAB</sku>
-    <title>Iron - 60 chewables</title>
-    <barcode/>
-    <price>22.50</price>
-    <cost>14.45</cost>
-    <available>true</available>
-    <quantity>11</quantity>
-    <description>&lt;p&gt;Een zachte, goed verdragen vorm van ijzer kan helpen bij het ondersteunen van een gezond ijzergehalte wanneer suppletie nodig is
-Vitamine C kan helpen bij het ondersteunen van een gezond ijzergebruik
-Kan helpen bij het ondersteunen van gezonde bloedcellen
-Kan helpen bij het ondersteunen van een gezonde spierfunctie en metabolisme&lt;/p&gt;
-&lt;p&gt;Iron Chewable by Seeking Health levert goed verdraagzaam, goed opgenomen ijzer als ferricglycinaat, samen met vitamine C ter ondersteuning van optimale ijzeropname. IJzer is een mineraal dat het lichaam nodig heeft voor een gezonde groei en ontwikkeling. Het lichaam gebruikt ijzer om hemoglobine te maken, een eiwit in rode bloedcellen dat zuurstof van de longen naar alle delen van het lichaam transporteert, en myoglobine, een eiwit dat zuurstof aan spieren levert. Ijzer is ook belangrijk voor de normale synthese van bepaalde hormonen en het behouden van gezonde bindweefsels.* 
-
-Ijzer heeft bepaalde ondersteunende voedingsstoffen nodig, zoals vitamine C, voor efficiënte opname en gebruik in het lichaam. Lage niveaus van deze voedingsstoffen kunnen het moeilijk maken om het ijzergehalte te verhogen, zelfs met supplement. Vitamine C combineert met ijzer tijdens de spijsvertering tot een verbinding die gemakkelijker door het lichaam wordt opgenomen en helpt het effect van bepaalde voedingsverbindingen die de ijzeropname belemmeren te minimaliseren, zoals calcium, fosfaat, tannines (in thee, koffie en chocolade) en fytaten (in granen en noten).*&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Vitamine C (ascorbinezuur) 25 mg
-&lt;br&gt;IJzer (als ijzerglycinaat) (Albion*) 10 mg&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Xylitol, Ascorbylpalmitaat, Natuurlijke kersensmaak, Kiezelzuur&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Kauw 1 tablet per dag &amp;#x27;s ochtends bij het ontbijt&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Kinderen en zwangere vrouwen of vrouwen die borstvoeding geven, dienen voor gebruik hun arts te raadplegen&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op een koele, droge plaats buiten het bereik van kinderen&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Chewable&lt;/p&gt;</description>
-  </product>
-  <product>
     <sku>BMINUS-CAP</sku>
     <title>B Minus - 100 capsules</title>
     <barcode/>
@@ -2165,56 +2188,6 @@ Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
 De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 100 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>ELYTE-U-POW</sku>
-    <title>Optimal Electrolyte Unflavored - 168.6 g powder</title>
-    <barcode/>
-    <price>45.00</price>
-    <cost>28.90</cost>
-    <available>false</available>
-    <quantity>0</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Diëten die voedingsmiddelen bevatten die goede bronnen van kalium en lage natrium zijn, kunnen het risico op hoge bloeddruk en beroerte verminderen.
-Kan helpen bij het ondersteunen van een gezonde hydratatie en vloeistofbalans*
-Kan helpen bij het ondersteunen van mitochondriale gezondheid*
-Kan helpen bij het ondersteunen van een gezonde spierfunctie*
-Kan helpen bij het ondersteunen van gezonde energieniveaus*&lt;/p&gt;
-&lt;p&gt;Optimal Electrolyte van Seeking Health biedt belangrijke voedingsstoffen in een gebruiksvriendelijke poedervorm met neutrale smaak om fysieke topprestaties te ondersteunen. Zonder kunstmatige smaak- of kleurstoffen biedt Optimal Electrolyte een gezond alternatief voor sportdranken met een hoog suikergehalte.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Niacine (als inositolhexanicotinaat) 25 mg 156%&lt;br&gt;Magnesium (als di-magnesiummalaat (Albion)) 125 mg 30%&lt;br&gt;Chloride (uit Himalyan roze zout) 233 mg 10%&lt;br&gt;Natrium (uit Himalyan roze zout) 150 mg 7%&lt;br&gt;Kalium (als kaliumbicarbonaat) 500 mg 11%&lt;br&gt;Hydratatie Blend (creatine (als creatine monohydraat / taurine / PeakATP® / adenosine 5&amp;#x27;-trifosfaat) 1.6 g ✝&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Appelzuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Voeg 1 maatlepel toe aan 250 ml water of zoals door een therapeut voorgeschreven. Voor het beste resultaat een kleine slok nemen, vasthouden en dan doorslikken. Niet binnen 2 uur voor het slapengaan innemen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur. Voor versheid, gebruik binnen 60 dagen na opening.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder · 30 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>RIBO-FLAV-CAP</sku>
-    <title>Riboflavin - 60 Capsules</title>
-    <barcode/>
-    <price>28.12</price>
-    <cost>18.06</cost>
-    <available>true</available>
-    <quantity>16</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Kan helpen bij het ondersteunen van een gezonde groei en ontwikkeling
-Kan helpen bij het ondersteunen van een gezonde energieproductie
-Kan helpen bij het ondersteunen van een gezond vetmetabolisme
-Kan helpen bij het ondersteunen van een gezond tryptofaanmetabolisme&lt;/p&gt;
-&lt;p&gt;Riboflavine van Seeking Health levert 400 mg riboflavine, ook bekend als vitamine B2, per vegetarische capsule. Riboflavine is belangrijk voor een gezonde groei en ontwikkeling, en voor de normale productie van rode bloedcellen. Het helpt ook bij het vrijmaken van energie uit koolhydraten. Riboflavine is een wateroplosbare B-vitamine die dagelijks door voedingsbronnen moet worden aangevuld om voldoende niveaus te behouden voor normale werking en gezondheid. Co-enzymvormen van riboflavine zijn nodig voor de omzetting van tryptofaan naar niacine en van B6 naar zijn co-enzymvorm (P-5-P). Riboflavine kan helpen bij het ondersteunen van een gezonde mitochondriale functie en kan helpen om een gezonde homocysteïnespiegel te behouden. Riboflavine is te vinden in voedingsmiddelen zoals melk, vlees, eieren, noten, verrijkt meel en groene groenten. Hoewel tekort niet gebruikelijk is in de Verenigde Staten, kan het voor bepaalde mensen noodzakelijk zijn om supplementen te gebruiken om voldoende dagelijkse inname van deze belangrijke voedingsstof te krijgen.*&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Riboflavine (als riboflavine en riboflavine-5&amp;#x27;-fosfaatnatrium) 400 mg (30,769% RI*)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Vegetarische capsule (hypromellose en water), ascorbylpalmitaat en silica&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 capsule per dag of zoals voorgeschreven door uw zorgverlener.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Kinderen en zwangere vrouwen of vrouwen die borstvoeding geven, dienen voor gebruik hun arts te raadplegen. Niet gebruiken als de verzegeling beschadigd is. Raadpleeg voor gebruik een arts als u medische aandoeningen heeft of als u medicijnen gebruikt (met name antibiotica, sulfabevattende medicijnen en medicijnen tegen malaria).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op een koele, droge plaats buiten het bereik van kinderen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>HYD-B12-LOZ</sku>
@@ -2245,6 +2218,33 @@ Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
 Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op een koele, droge plaats buiten het bereik van kinderen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Lozenge · 60 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>ELYTE-U-POW</sku>
+    <title>Optimal Electrolyte Unflavored - 168.6 g powder</title>
+    <barcode/>
+    <price>45.00</price>
+    <cost>28.90</cost>
+    <available>false</available>
+    <quantity>0</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Diëten die voedingsmiddelen bevatten die goede bronnen van kalium en lage natrium zijn, kunnen het risico op hoge bloeddruk en beroerte verminderen.
+Kan helpen bij het ondersteunen van een gezonde hydratatie en vloeistofbalans*
+Kan helpen bij het ondersteunen van mitochondriale gezondheid*
+Kan helpen bij het ondersteunen van een gezonde spierfunctie*
+Kan helpen bij het ondersteunen van gezonde energieniveaus*&lt;/p&gt;
+&lt;p&gt;Optimal Electrolyte van Seeking Health biedt belangrijke voedingsstoffen in een gebruiksvriendelijke poedervorm met neutrale smaak om fysieke topprestaties te ondersteunen. Zonder kunstmatige smaak- of kleurstoffen biedt Optimal Electrolyte een gezond alternatief voor sportdranken met een hoog suikergehalte.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Niacine (als inositolhexanicotinaat) 25 mg 156%&lt;br&gt;Magnesium (als di-magnesiummalaat (Albion)) 125 mg 30%&lt;br&gt;Chloride (uit Himalyan roze zout) 233 mg 10%&lt;br&gt;Natrium (uit Himalyan roze zout) 150 mg 7%&lt;br&gt;Kalium (als kaliumbicarbonaat) 500 mg 11%&lt;br&gt;Hydratatie Blend (creatine (als creatine monohydraat / taurine / PeakATP® / adenosine 5&amp;#x27;-trifosfaat) 1.6 g ✝&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Appelzuur.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Voeg 1 maatlepel toe aan 250 ml water of zoals door een therapeut voorgeschreven. Voor het beste resultaat een kleine slok nemen, vasthouden en dan doorslikken. Niet binnen 2 uur voor het slapengaan innemen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerde en evenwichtige voeding en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op kamertemperatuur. Voor versheid, gebruik binnen 60 dagen na opening.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Powder · 30 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>ZINC-LOZ</sku>
@@ -2329,36 +2329,6 @@ De aanbevolen dagelijkse hoeveelheid mag niet overschreden worden.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>NIACIN-CAP</sku>
-    <title>Niacin - 100 Capsules</title>
-    <barcode/>
-    <price>24.75</price>
-    <cost>15.90</cost>
-    <available>true</available>
-    <quantity>4</quantity>
-    <description>&lt;p&gt;Belangrijkste voordelen en acties*
-
-Kan helpen bij het ondersteunen van de cellulaire gezondheid en normale energieproductie
-Kan helpen bij het ondersteunen van een gezond metabolisme en een gezonde spijsvertering
-Kan helpen bij het ondersteunen van een gezonde huid
-Kan de gezondheid van de bloedsomloop helpen ondersteunen&lt;/p&gt;
-&lt;p&gt;Niacine-capsules van Seeking Health bevatten 50 mg niacine, ook bekend als vitamine B3, een voedingsstof die van nature in het lichaam wordt aangemaakt en in veel van het voedsel dat we eten voorkomt. Niacine kan helpen bij het ondersteunen van een gezonde bloedsomloop, een gezond koolhydraat- en vetmetabolisme en een gezonde huid. Omdat het lichaam niacine niet kan opslaan, heeft het elke dag voldoende inname van deze belangrijke vitamine nodig.* 
-
-Niacine kan de normale stemmingsregulatie ondersteunen door symptomen te verlichten die verband kunnen houden met een tekort aan deze belangrijke vitamine. Een van de bouwstenen van serotonine is het aminozuur tryptofaan en een van de bouwstenen van tryptofaan is niacine. Tryptofaan helpt ook om gezonde niveaus van niacine in het lichaam te behouden. Als tryptofaan wordt verdeeld tussen de productie van serotonine en de productie van niacine, kan de productie van serotonine worden verminderd wanneer de niacinespiegels onvoldoende zijn. Aanvullende niacine en tryptofaan kunnen gunstig zijn voor een gezond humeur.* 
-
-Niacine is belangrijk voor een goede werking van alle cellen, inclusief de cellen van de hersenen en het zenuwstelsel. Niacine heeft het bekende effect van het veroorzaken van vasodilatatie, vaak de niacine &amp;quot;flush&amp;quot; genoemd, wat een opening is van kleine bloedvaten (haarvaten) voor een verhoogde bloedstroom. Dit zijn de bloedvaten die van meeste waarde zijn bij het bereiken van vetweefsel. Een gezonde doorbloeding is belangrijk om ervoor te zorgen dat gifstoffen die in deze vetweefsels zijn opgeslagen, in de bloedbaan worden verwijderd en uit het lichaam worden verwerkt. Niacine kan ook een gezonde huid ondersteunen door het normaal vasthouden van vocht, elasticiteit en tonus te bevorderen. Niacine kan ook gezond kraakbeen ondersteunen.*
-
-Voor dezelfde hoeveelheid niacine in zuigtabletvorm voor degenen die moeite hebben met het doorslikken van capsules, overweeg dan onze niacine-zuigtabletten.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Niacine (nicotinezuur) 50 mg NE (313% RI*)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Microcystalline cellulose, vegetarische capsule (hypromellose en water), ascorbylpalmitaat, L-leucine en silica&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 capsule per dag in met voedsel of zoals voorgeschreven door uw zorgverlener.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Kinderen en zwangere vrouwen of vrouwen die borstvoeding geven, dienen voor gebruik hun arts te raadplegen. Niet gebruiken als de verzegeling beschadigd is. Raadpleeg voor gebruik een beroepsbeoefenaar in de gezondheidszorg als u antibiotica, cholesterolverlagende medicijnen, bloeddrukmedicatie, alfaremmers of andere medicijnen gebruikt. Niacine kan een &amp;quot;blos&amp;quot;-gevoel veroorzaken, waaronder tintelingen, een warm gevoel, blozen of rood worden (meestal op het gezicht, de oren, de nek of de borst). Deze reactie komt vaker voor bij personen die nog niet eerder niacine-bevattende supplementen hebben gebruikt, of bij mensen die gevoelig zijn voor niacine. Het verdwijnt meestal binnen een paar minuten tot een paar uur, afhankelijk van het individu. U kunt uw kans op het ervaren van die reactie verkleinen door een maaltijd te eten voor of zeer kort na het innemen van een supplement met niacine, veel water te drinken en ervoor te zorgen dat uw dosis geschikt is. Het is misschien het beste om te beginnen met slechts een deel van een portie en geleidelijk op te bouwen naar de gewenste dosis, zodat je systeem kan wennen aan de niacine. We raden u aan een beroepsbeoefenaar in de gezondheidszorg te raadplegen voor hulp bij het bepalen van de beste dosis niacine voor uw individuele behoeften, en dat u met uw arts praat over eventuele bijwerkingen die u ervaart tijdens het gebruik van niacine.
-Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Kunstmatige Kleurstoffen&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op een koele, droge plaats buiten het bereik van kinderen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 100 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
     <sku>MAG-MAL-TAB</sku>
     <title>Magnesium Chewable - 100 tablets</title>
     <barcode/>
@@ -2388,6 +2358,36 @@ Voor een grotere dosisflexibiliteit in een eenvoudig poederformaat, overweeg dan
 Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Kunstmatige Kleurstoffen, Kunstmatige Aroma&amp;#x27;s&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op een koele, droge plaats buiten het bereik van kinderen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Chewable · 100 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
+    <sku>NIACIN-CAP</sku>
+    <title>Niacin - 100 Capsules</title>
+    <barcode/>
+    <price>24.75</price>
+    <cost>15.90</cost>
+    <available>true</available>
+    <quantity>4</quantity>
+    <description>&lt;p&gt;Belangrijkste voordelen en acties*
+
+Kan helpen bij het ondersteunen van de cellulaire gezondheid en normale energieproductie
+Kan helpen bij het ondersteunen van een gezond metabolisme en een gezonde spijsvertering
+Kan helpen bij het ondersteunen van een gezonde huid
+Kan de gezondheid van de bloedsomloop helpen ondersteunen&lt;/p&gt;
+&lt;p&gt;Niacine-capsules van Seeking Health bevatten 50 mg niacine, ook bekend als vitamine B3, een voedingsstof die van nature in het lichaam wordt aangemaakt en in veel van het voedsel dat we eten voorkomt. Niacine kan helpen bij het ondersteunen van een gezonde bloedsomloop, een gezond koolhydraat- en vetmetabolisme en een gezonde huid. Omdat het lichaam niacine niet kan opslaan, heeft het elke dag voldoende inname van deze belangrijke vitamine nodig.* 
+
+Niacine kan de normale stemmingsregulatie ondersteunen door symptomen te verlichten die verband kunnen houden met een tekort aan deze belangrijke vitamine. Een van de bouwstenen van serotonine is het aminozuur tryptofaan en een van de bouwstenen van tryptofaan is niacine. Tryptofaan helpt ook om gezonde niveaus van niacine in het lichaam te behouden. Als tryptofaan wordt verdeeld tussen de productie van serotonine en de productie van niacine, kan de productie van serotonine worden verminderd wanneer de niacinespiegels onvoldoende zijn. Aanvullende niacine en tryptofaan kunnen gunstig zijn voor een gezond humeur.* 
+
+Niacine is belangrijk voor een goede werking van alle cellen, inclusief de cellen van de hersenen en het zenuwstelsel. Niacine heeft het bekende effect van het veroorzaken van vasodilatatie, vaak de niacine &amp;quot;flush&amp;quot; genoemd, wat een opening is van kleine bloedvaten (haarvaten) voor een verhoogde bloedstroom. Dit zijn de bloedvaten die van meeste waarde zijn bij het bereiken van vetweefsel. Een gezonde doorbloeding is belangrijk om ervoor te zorgen dat gifstoffen die in deze vetweefsels zijn opgeslagen, in de bloedbaan worden verwijderd en uit het lichaam worden verwerkt. Niacine kan ook een gezonde huid ondersteunen door het normaal vasthouden van vocht, elasticiteit en tonus te bevorderen. Niacine kan ook gezond kraakbeen ondersteunen.*
+
+Voor dezelfde hoeveelheid niacine in zuigtabletvorm voor degenen die moeite hebben met het doorslikken van capsules, overweeg dan onze niacine-zuigtabletten.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Hypoallergenic, Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Niacine (nicotinezuur) 50 mg NE (313% RI*)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Overige ingrediënten:&lt;/strong&gt; Microcystalline cellulose, vegetarische capsule (hypromellose en water), ascorbylpalmitaat, L-leucine en silica&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 1 capsule per dag in met voedsel of zoals voorgeschreven door uw zorgverlener.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Kinderen en zwangere vrouwen of vrouwen die borstvoeding geven, dienen voor gebruik hun arts te raadplegen. Niet gebruiken als de verzegeling beschadigd is. Raadpleeg voor gebruik een beroepsbeoefenaar in de gezondheidszorg als u antibiotica, cholesterolverlagende medicijnen, bloeddrukmedicatie, alfaremmers of andere medicijnen gebruikt. Niacine kan een &amp;quot;blos&amp;quot;-gevoel veroorzaken, waaronder tintelingen, een warm gevoel, blozen of rood worden (meestal op het gezicht, de oren, de nek of de borst). Deze reactie komt vaker voor bij personen die nog niet eerder niacine-bevattende supplementen hebben gebruikt, of bij mensen die gevoelig zijn voor niacine. Het verdwijnt meestal binnen een paar minuten tot een paar uur, afhankelijk van het individu. U kunt uw kans op het ervaren van die reactie verkleinen door een maaltijd te eten voor of zeer kort na het innemen van een supplement met niacine, veel water te drinken en ervoor te zorgen dat uw dosis geschikt is. Het is misschien het beste om te beginnen met slechts een deel van een portie en geleidelijk op te bouwen naar de gewenste dosis, zodat je systeem kan wennen aan de niacine. We raden u aan een beroepsbeoefenaar in de gezondheidszorg te raadplegen voor hulp bij het bepalen van de beste dosis niacine voor uw individuele behoeften, en dat u met uw arts praat over eventuele bijwerkingen die u ervaart tijdens het gebruik van niacine.
+Vrij van: Melk, Ei, Vis, Schaaldieren, Noten, Pinda&amp;#x27;s, Tarwe, Kunstmatige Kleurstoffen&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Gesloten bewaren op een koele, droge plaats buiten het bereik van kinderen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 100 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>GLUT-PLUS-LOZ</sku>
@@ -2461,6 +2461,25 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 60 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
+    <sku>ESTRO-NUT-CAP</sku>
+    <title>Estrogen Nutrients - 60 capsules</title>
+    <barcode/>
+    <price>50.62</price>
+    <cost>32.51</cost>
+    <available>false</available>
+    <quantity>0</quantity>
+    <description>&lt;p&gt;Estrogen Nutrients is een uitgebreide formule die is ontworpen om de fysiologische routes van oestrogeenmetabolisme en -afgifte te ondersteunen. Geformuleerd met zeer bio-beschikbare botanische extracten en gerichte voedingscofactoren, faciliteert het een gebalanceerde enzymatische activiteit over meerdere fasen van leverbiotransformatie. Deze synergetische mix levert de chemische voorlopers die nodig zijn om optimale hormonale homeostase bij zowel mannen als vrouwen te behouden.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Vegan&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Riboflavin (as riboflavin-5-phosphate sodium) – 5 mg&lt;br&gt;Molybdenum (as molybdenum glycinate malate) – 100 µg&lt;br&gt;Estrogen Nutrients Proprietary Blend – 1120 mg&lt;br&gt;Vegetarian capsule (hypromellose and water)&lt;br&gt;Microcrystalline cellulose&lt;br&gt;Rice bran wax&lt;br&gt;Silica&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 2 capsules met eten, idealiter na het avondeten of zoals voorgeschreven door een zorgverlener.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
+Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
+Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
+  </product>
+  <product>
     <sku>MULTI-SENS-CAP</sku>
     <title>Multivitamin One Sensitive - 45 capsules</title>
     <barcode/>
@@ -2493,17 +2512,16 @@ Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 45 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
-    <sku>ESTRO-NUT-CAP</sku>
-    <title>Estrogen Nutrients - 60 capsules</title>
+    <sku>MAST-CELL-CAP</sku>
+    <title>Mast Cell Nutrients - 60 capsules</title>
     <barcode/>
-    <price>50.62</price>
-    <cost>32.51</cost>
-    <available>false</available>
-    <quantity>0</quantity>
-    <description>&lt;p&gt;Estrogen Nutrients is een uitgebreide formule die is ontworpen om de fysiologische routes van oestrogeenmetabolisme en -afgifte te ondersteunen. Geformuleerd met zeer bio-beschikbare botanische extracten en gerichte voedingscofactoren, faciliteert het een gebalanceerde enzymatische activiteit over meerdere fasen van leverbiotransformatie. Deze synergetische mix levert de chemische voorlopers die nodig zijn om optimale hormonale homeostase bij zowel mannen als vrouwen te behouden.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kenmerken:&lt;/strong&gt; Vegan&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Riboflavin (as riboflavin-5-phosphate sodium) – 5 mg&lt;br&gt;Molybdenum (as molybdenum glycinate malate) – 100 µg&lt;br&gt;Estrogen Nutrients Proprietary Blend – 1120 mg&lt;br&gt;Vegetarian capsule (hypromellose and water)&lt;br&gt;Microcrystalline cellulose&lt;br&gt;Rice bran wax&lt;br&gt;Silica&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem 2 capsules met eten, idealiter na het avondeten of zoals voorgeschreven door een zorgverlener.&lt;/p&gt;
+    <price>79.90</price>
+    <cost>51.31</cost>
+    <available>true</available>
+    <quantity>2</quantity>
+    <description>&lt;p&gt;Mastcelvoedingsstoffen is een geavanceerde, zeer bio-beschikbare formulering die is ontworpen om specifieke botanische extracten en gerichte micronutriënten te leveren. Het complex maakt gebruik van geavanceerde fytosoom- en fosfolipidetechnologieën om de fysiologische opname van gevoelige flavonoïden zoals quercetine en luteoline te maximaliseren. Het wordt verder versterkt met een zeer stabiele, geacetyleerde vorm van glutathion en zuiver ascorbinezuur ter ondersteuning van essentiële cellulaire biochemie.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Vitamin C (as ascorbic acid) – 150 mg&lt;br&gt;Mast Cell Nutrients Blend – 1.03 mg&lt;br&gt;Capsule (hypromellose and water)&lt;br&gt;Rice bran wax&lt;br&gt;Leucine&lt;br&gt;Microcrystalline cellulose&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem dagelijks 2 capsules bij een maaltijd, of zoals voorgeschreven door een zorgverlener.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
 Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
@@ -2530,24 +2548,6 @@ Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
 Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Lozenge · 60 porties per verpakking&lt;/p&gt;</description>
-  </product>
-  <product>
-    <sku>MAST-CELL-CAP</sku>
-    <title>Mast Cell Nutrients - 60 capsules</title>
-    <barcode/>
-    <price>79.90</price>
-    <cost>51.31</cost>
-    <available>true</available>
-    <quantity>2</quantity>
-    <description>&lt;p&gt;Mastcelvoedingsstoffen is een geavanceerde, zeer bio-beschikbare formulering die is ontworpen om specifieke botanische extracten en gerichte micronutriënten te leveren. Het complex maakt gebruik van geavanceerde fytosoom- en fosfolipidetechnologieën om de fysiologische opname van gevoelige flavonoïden zoals quercetine en luteoline te maximaliseren. Het wordt verder versterkt met een zeer stabiele, geacetyleerde vorm van glutathion en zuiver ascorbinezuur ter ondersteuning van essentiële cellulaire biochemie.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ingrediënten:&lt;/strong&gt;&lt;br&gt;Vitamin C (as ascorbic acid) – 150 mg&lt;br&gt;Mast Cell Nutrients Blend – 1.03 mg&lt;br&gt;Capsule (hypromellose and water)&lt;br&gt;Rice bran wax&lt;br&gt;Leucine&lt;br&gt;Microcrystalline cellulose&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dosering:&lt;/strong&gt; Neem dagelijks 2 capsules bij een maaltijd, of zoals voorgeschreven door een zorgverlener.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Allergenen:&lt;/strong&gt; Bevat geen bekende allergenen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Waarschuwingen:&lt;/strong&gt; Voedingssupplementen zijn geen vervanging voor een gevarieerd en uitgebalanceerd dieet en een gezonde levensstijl.
-Bewaar voedingssupplementen buiten het bereik van kleine kinderen.
-Overschrijd de aanbevolen dagelijkse inname niet.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bewaren:&lt;/strong&gt; Bewaar gesloten op kamertemperatuur.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vorm:&lt;/strong&gt; Capsule · 30 porties per verpakking&lt;/p&gt;</description>
   </product>
   <product>
     <sku>PWO-NUT-POW</sku>
